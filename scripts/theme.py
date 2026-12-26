@@ -1,7 +1,7 @@
 """Shared page shell for every Butterfly view."""
 from __future__ import annotations
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 _SHORT_WORDS = {"INC", "CO", "THE", "OF", "AND", "NEW", "AIR", "GAS", "OIL"}
 

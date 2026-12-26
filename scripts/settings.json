@@ -55,12 +55,13 @@
     "monthly": {
       "id": "1m",
       "label": "Monthly",
-      "derive_from_daily": true,
-      "min_bars": 20,
+      "min_bars": 55,
       "activation": {
         "kind": "every_trading_day"
       },
-      "status": "Month to date \u00b7 final at month end"
+      "status": "Month to date \u00b7 final at month end",
+      "source_interval": "1mo",
+      "range": "5y"
     },
     "quarterly": {
       "id": "1q",
