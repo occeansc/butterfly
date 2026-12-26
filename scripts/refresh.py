@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Regenerate index.html from Yahoo data, keeping the last good snapshot on failure.
+"""Regenerate the RSI snapshot, Leadership and Signal Leads.
 
-Leadership and Signal Leads need private scan history that is not in this
-repo, so they stay as dated snapshots and are not regenerated here.
+Each lane keeps its last good output on failure (see history.py for the
+compressed scan history in data/).
 """
 from __future__ import annotations
 import argparse, json, re, subprocess, sys
@@ -42,10 +42,7 @@ def normalised(html):
     html = re.sub(r"Last updated: [^<]+", "Last updated: DATE", html)
     return html
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--force", action="store_true", help="Run on weekends/holidays too")
-    args = ap.parse_args()
+def refresh_snapshot(args) -> int:
     cfg = json.loads((SCRIPTS / "config.json").read_text())
     holidays = set((cfg.get("market_holidays") or {}).get("US") or [])
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
@@ -85,6 +82,20 @@ def main() -> int:
     stamp = now_et.strftime("%Y%m%d%H%M")
     sw.write_text(re.sub(r"butterfly-([\d.]+)-[0-9A-Za-z]+", rf"butterfly-\1-{stamp}", sw.read_text()))
     print(f"Updated index.html ({','.join(periods)}), coverage {match.group(1)}/{match.group(2)}.")
+    return 0
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", action="store_true", help="Run RSI snapshot on weekends/holidays too")
+    args = ap.parse_args()
+    refresh_snapshot(args)
+    # History lane self-gates: scans only on US trading days, otherwise it
+    # re-renders from the checkpoint and catches up completed periods.
+    run = subprocess.run([sys.executable, str(SCRIPTS / "history.py")],
+                         text=True, capture_output=True, timeout=1500)
+    print((run.stdout or "").strip())
+    if run.returncode != 0:
+        print(f"::warning::History refresh failed; keeping last good pages.\n{run.stderr}")
     return 0
 
 if __name__ == "__main__":

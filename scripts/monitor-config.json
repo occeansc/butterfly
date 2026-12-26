@@ -1,0 +1,1238 @@
+{
+ "alert_output": {
+  "compact_max_opportunities_per_sector": 3,
+  "compact_when_total_opportunities_above": 20,
+  "max_high_liquidity_opportunities": 20,
+  "max_opportunities": 60,
+  "max_opportunities_per_sector": 5,
+  "show_high_liquidity_empty": true
+ },
+ "audit_log": {
+  "enabled": true,
+  "jsonl_path": "audit.jsonl",
+  "max_seen_ids": 20000
+ },
+ "categories": {
+  "Biotech & Genomics": {
+   "BIIB": "Biogen Inc.",
+   "INCY": "Incyte Corp."
+  },
+  "Butterfly List / AI & Machine Learning": {
+   "AAPL": "Apple",
+   "AEVA": "Aeva Technologies",
+   "AI": "C3.ai",
+   "ANT": "Anthropic",
+   "APP": "AppLovin",
+   "ASAN": "Asana",
+   "BBAI": "BigBear.ai",
+   "BRZE": "Braze",
+   "CBRS": "Cerebras Systems",
+   "CRWV": "CoreWeave",
+   "GOOG": "Alphabet",
+   "IBM": "IBM",
+   "META": "Meta Platforms",
+   "MSFT": "Microsoft",
+   "NICE": "NICE Systems",
+   "NVDA": "NVIDIA",
+   "ORCL": "Oracle",
+   "PEGA": "Pegasystems",
+   "PLTR": "Palantir",
+   "RXRX": "Recursion Pharmaceuticals",
+   "SDGR": "Schrodinger",
+   "SOUN": "SoundHound AI",
+   "TEM": "Tempus AI",
+   "UPST": "Upstart"
+  },
+  "Butterfly List / Advanced Air Mobility": {
+   "ACHR": "Archer Aviation",
+   "BA": "Boeing",
+   "EH": "EHang",
+   "EVEX": "Eve Holding",
+   "GE": "GE Aerospace",
+   "HON": "Honeywell",
+   "JOBY": "Joby Aviation",
+   "RTX": "RTX",
+   "SRFM": "Surf Air Mobility",
+   "TXT": "Textron"
+  },
+  "Butterfly List / Biotech & Genomics": {
+   "ALNY": "Alnylam Pharmaceuticals",
+   "ARWR": "Arrowhead Pharmaceuticals",
+   "BEAM": "Beam Therapeutics",
+   "BMRN": "BioMarin Pharmaceutical",
+   "BNTX": "BioNTech",
+   "CRSP": "CRISPR Therapeutics",
+   "DNA": "Ginkgo Bioworks",
+   "EDIT": "Editas Medicine",
+   "GH": "Guardant Health",
+   "HALO": "Halozyme Therapeutics",
+   "ILMN": "Illumina",
+   "INSM": "Insmed",
+   "IONS": "Ionis Pharmaceuticals",
+   "MRNA": "Moderna",
+   "NTLA": "Intellia Therapeutics",
+   "NTRA": "Natera",
+   "PACB": "Pacific Biosciences",
+   "PRME": "Prime Medicine",
+   "REGN": "Regeneron",
+   "SANA": "Sana Biotechnology",
+   "TWST": "Twist Bioscience",
+   "TXG": "10x Genomics",
+   "VRTX": "Vertex Pharmaceuticals"
+  },
+  "Butterfly List / Clean Energy & Solar": {
+   "ARRY": "Array Technologies",
+   "BE": "Bloom Energy",
+   "CSIQ": "Canadian Solar",
+   "CWEN": "Clearway Energy",
+   "DQ": "Daqo New Energy",
+   "ENPH": "Enphase Energy",
+   "EOSE": "Eos Energy Enterprises",
+   "FCEL": "FuelCell Energy",
+   "FLNC": "Fluence Energy",
+   "FSLR": "First Solar",
+   "HASI": "HA Sustainable Infrastructure",
+   "JKS": "JinkoSolar",
+   "NEE": "NextEra Energy",
+   "NXT": "Nextracker",
+   "ORA": "Ormat Technologies",
+   "PLUG": "Plug Power",
+   "RUN": "Sunrun",
+   "SEDG": "SolarEdge",
+   "SHLS": "Shoals Technologies",
+   "SPRU": "Spruce Power"
+  },
+  "Butterfly List / Consumer & E-commerce": {
+   "AMZN": "Amazon",
+   "BABA": "Alibaba",
+   "CHWY": "Chewy",
+   "CMG": "Chipotle Mexican Grill",
+   "COST": "Costco",
+   "CPNG": "Coupang",
+   "DASH": "DoorDash",
+   "DPZ": "Domino's Pizza",
+   "EBAY": "eBay",
+   "ELF": "e.l.f. Beauty",
+   "ETSY": "Etsy",
+   "HD": "Home Depot",
+   "JD": "JD.com",
+   "LOW": "Lowe's",
+   "MCD": "McDonald's",
+   "MELI": "MercadoLibre",
+   "PDD": "PDD Holdings",
+   "SBUX": "Starbucks",
+   "SE": "Sea Limited",
+   "TGT": "Target",
+   "W": "Wayfair",
+   "WMT": "Walmart",
+   "YUM": "Yum! Brands"
+  },
+  "Butterfly List / Cybersecurity": {
+   "AKAM": "Akamai Technologies",
+   "BB": "BlackBerry",
+   "CRWD": "CrowdStrike",
+   "CSCO": "Cisco Systems",
+   "DT": "Dynatrace",
+   "FFIV": "F5",
+   "FSLY": "Fastly",
+   "FTNT": "Fortinet",
+   "GEN": "Gen Digital",
+   "NET": "Cloudflare",
+   "OKTA": "Okta",
+   "PANW": "Palo Alto Networks",
+   "QLYS": "Qualys",
+   "RBRK": "Rubrik",
+   "RPD": "Rapid7",
+   "S": "SentinelOne",
+   "TENB": "Tenable",
+   "VRNS": "Varonis Systems",
+   "ZS": "Zscaler"
+  },
+  "Butterfly List / Defense & Aerospace": {
+   "AIR": "AAR Corp",
+   "AVAV": "AeroVironment",
+   "BAH": "Booz Allen Hamilton",
+   "BWXT": "BWX Technologies",
+   "CACI": "CACI International",
+   "CW": "Curtiss-Wright",
+   "DRS": "Leonardo DRS",
+   "GD": "General Dynamics",
+   "HEI": "HEICO",
+   "HII": "Huntington Ingalls",
+   "HWM": "Howmet Aerospace",
+   "KTOS": "Kratos Defense",
+   "LDOS": "Leidos",
+   "LHX": "L3Harris",
+   "LMT": "Lockheed Martin",
+   "MRCY": "Mercury Systems",
+   "NOC": "Northrop Grumman",
+   "OSK": "Oshkosh",
+   "SAIC": "SAIC",
+   "TDG": "TransDigm",
+   "TDY": "Teledyne"
+  },
+  "Butterfly List / Digital Assets & Crypto": {
+   "APLD": "Applied Digital",
+   "ARBK": "Argo Blockchain",
+   "BKKT": "Bakkt",
+   "BTCS": "BTCS Inc",
+   "CAN": "Canaan",
+   "CIFR": "Cipher Mining",
+   "CLSK": "CleanSpark",
+   "COIN": "Coinbase",
+   "CORZ": "Core Scientific",
+   "CRCL": "Circle Internet Group",
+   "GLXY": "Galaxy Digital",
+   "HIVE": "HIVE Digital",
+   "HUT": "Hut 8",
+   "MARA": "Marathon Digital",
+   "MSTR": "MicroStrategy",
+   "RIOT": "Riot Platforms",
+   "WULF": "TeraWulf"
+  },
+  "Butterfly List / Digital Health & Telehealth": {
+   "ALHC": "Alignment Healthcare",
+   "AMWL": "American Well",
+   "CLOV": "Clover Health",
+   "DOCS": "Doximity",
+   "EVH": "Evolent Health",
+   "GDRX": "GoodRx",
+   "HCAT": "Health Catalyst",
+   "HIMS": "Hims & Hers Health",
+   "HQY": "HealthEquity",
+   "LFMD": "LifeMD",
+   "LFST": "LifeStance Health",
+   "OSCR": "Oscar Health",
+   "PGNY": "Progyny",
+   "PHR": "Phreesia",
+   "PRVA": "Privia Health",
+   "TDOC": "Teladoc Health",
+   "WAY": "Waystar"
+  },
+  "Butterfly List / Drones & Defense Autonomy": {
+   "AXON": "Axon Enterprise",
+   "ONDS": "Ondas Holdings",
+   "PDYN": "Palladyne AI",
+   "RCAT": "Red Cat Holdings"
+  },
+  "Butterfly List / EV, Battery & Autonomy": {
+   "ALB": "Albemarle",
+   "AMPX": "Amprius Technologies",
+   "AUR": "Aurora Innovation",
+   "BLNK": "Blink Charging",
+   "CHPT": "ChargePoint",
+   "ENVX": "Enovix",
+   "EVGO": "EVgo",
+   "LAC": "Lithium Americas",
+   "LCID": "Lucid Group",
+   "LI": "Li Auto",
+   "MBLY": "Mobileye",
+   "MP": "MP Materials",
+   "NIO": "NIO",
+   "OUST": "Ouster",
+   "QS": "QuantumScape",
+   "RIVN": "Rivian",
+   "SES": "SES AI",
+   "SLDP": "Solid Power",
+   "SQM": "SQM",
+   "TSLA": "Tesla",
+   "XPEV": "XPeng"
+  },
+  "Butterfly List / Fintech & Insurtech": {
+   "AFRM": "Affirm",
+   "DAVE": "Dave",
+   "FICO": "Fair Isaac",
+   "FIS": "Fidelity National Information Services",
+   "FLYW": "Flywire",
+   "FOUR": "Shift4 Payments",
+   "GPN": "Global Payments",
+   "HOOD": "Robinhood",
+   "LMND": "Lemonade",
+   "MQ": "Marqeta",
+   "NRDS": "NerdWallet",
+   "PAGS": "PagSeguro Digital",
+   "PAYO": "Payoneer",
+   "PYPL": "PayPal",
+   "QFIN": "Qifu Technology",
+   "RELY": "Remitly",
+   "ROOT": "Root Insurance",
+   "SOFI": "SoFi Technologies",
+   "STNE": "StoneCo",
+   "TOST": "Toast",
+   "WEX": "WEX",
+   "XYZ": "Block"
+  },
+  "Butterfly List / Gaming, Betting & Live Entertainment": {
+   "CHDN": "Churchill Downs",
+   "DKNG": "DraftKings",
+   "LVS": "Las Vegas Sands",
+   "LYV": "Live Nation Entertainment",
+   "MGM": "MGM Resorts",
+   "PENN": "PENN Entertainment",
+   "RBLX": "Roblox",
+   "RSI": "Rush Street Interactive",
+   "TKO": "TKO Group",
+   "TTWO": "Take-Two Interactive",
+   "WYNN": "Wynn Resorts"
+  },
+  "Butterfly List / Healthcare Tools & Diagnostics": {
+   "A": "Agilent Technologies",
+   "ABT": "Abbott Laboratories",
+   "BSX": "Boston Scientific",
+   "DHR": "Danaher",
+   "DXCM": "Dexcom",
+   "EW": "Edwards Lifesciences",
+   "IDXX": "IDEXX Laboratories",
+   "ISRG": "Intuitive Surgical",
+   "PODD": "Insulet",
+   "QSI": "Quantum-Si",
+   "TMO": "Thermo Fisher Scientific",
+   "WAT": "Waters Corporation"
+  },
+  "Butterfly List / Homebuilders & Housing": {
+   "BLDR": "Builders FirstSource",
+   "DHI": "D.R. Horton",
+   "KBH": "KB Home",
+   "LEN": "Lennar",
+   "MAS": "Masco",
+   "MTH": "Meritage Homes",
+   "NVR": "NVR",
+   "PHM": "PulteGroup",
+   "TOL": "Toll Brothers"
+  },
+  "Butterfly List / Industrials & Materials": {
+   "AA": "Alcoa",
+   "APD": "Air Products and Chemicals",
+   "CAT": "Caterpillar",
+   "CENX": "Century Aluminum",
+   "CF": "CF Industries",
+   "CLF": "Cleveland-Cliffs",
+   "DD": "DuPont",
+   "DE": "Deere & Company",
+   "DOW": "Dow",
+   "EMN": "Eastman Chemical",
+   "EXP": "Eagle Materials",
+   "FCX": "Freeport-McMoRan",
+   "MLM": "Martin Marietta Materials",
+   "MMM": "3M",
+   "MOS": "Mosaic",
+   "NEM": "Newmont",
+   "NUE": "Nucor",
+   "STLD": "Steel Dynamics",
+   "STRL": "Sterling Infrastructure",
+   "URI": "United Rentals",
+   "VMC": "Vulcan Materials"
+  },
+  "Butterfly List / Media, Telecom & Entertainment": {
+   "CHTR": "Charter Communications",
+   "CMCSA": "Comcast",
+   "DIS": "Walt Disney",
+   "FOXA": "Fox",
+   "IMAX": "IMAX",
+   "MTCH": "Match Group",
+   "NFLX": "Netflix",
+   "NWSA": "News Corp",
+   "NYT": "New York Times",
+   "PINS": "Pinterest",
+   "ROKU": "Roku",
+   "SIRI": "Sirius XM",
+   "SKYD": "Skydance",
+   "SNAP": "Snap",
+   "T": "AT&T",
+   "TMUS": "T-Mobile US",
+   "VZ": "Verizon",
+   "WMG": "Warner Music Group"
+  },
+  "Butterfly List / Mobility & Logistics": {
+   "ALGT": "Allegiant Travel",
+   "CAR": "Avis Budget Group",
+   "CHRW": "C.H. Robinson",
+   "EXPD": "Expeditors International",
+   "FDX": "FedEx",
+   "GXO": "GXO Logistics",
+   "HTZ": "Hertz Global",
+   "JBHT": "J.B. Hunt",
+   "KNX": "Knight-Swift Transportation",
+   "LSTR": "Landstar System",
+   "LYFT": "Lyft",
+   "ODFL": "Old Dominion Freight Line",
+   "RXO": "RXO",
+   "SAIA": "Saia",
+   "SKYW": "SkyWest",
+   "UBER": "Uber Technologies",
+   "ULCC": "Frontier Group",
+   "UPS": "United Parcel Service",
+   "XPO": "XPO"
+  },
+  "Butterfly List / Nuclear & Uranium": {
+   "ASPI": "ASP Isotopes",
+   "BHP": "BHP Group",
+   "CCJ": "Cameco",
+   "CEG": "Constellation Energy",
+   "ETR": "Entergy",
+   "EU": "enCore Energy",
+   "EXC": "Exelon",
+   "GEV": "GE Vernova",
+   "LEU": "Centrus Energy",
+   "LTBR": "Lightbridge",
+   "NNE": "Nano Nuclear Energy",
+   "NRG": "NRG Energy",
+   "NXE": "NexGen Energy",
+   "OKLO": "Oklo",
+   "RIO": "Rio Tinto",
+   "SMR": "NuScale Power",
+   "TLN": "Talen Energy",
+   "UROY": "Uranium Royalty",
+   "VST": "Vistra"
+  },
+  "Butterfly List / Oil & Gas / Energy": {
+   "BKR": "Baker Hughes",
+   "BP": "BP ADR",
+   "CNQ": "Canadian Natural Resources",
+   "COP": "ConocoPhillips",
+   "CVX": "Chevron",
+   "DVN": "Devon Energy",
+   "ENB": "Enbridge",
+   "EOG": "EOG Resources",
+   "EQT": "EQT",
+   "FANG": "Diamondback Energy",
+   "HAL": "Halliburton",
+   "KMI": "Kinder Morgan",
+   "LNG": "Cheniere Energy",
+   "MPC": "Marathon Petroleum",
+   "OKE": "ONEOK",
+   "OXY": "Occidental Petroleum",
+   "PSX": "Phillips 66",
+   "SHEL": "Shell ADR",
+   "SLB": "SLB",
+   "SU": "Suncor Energy",
+   "TRGP": "Targa Resources",
+   "TTE": "TotalEnergies ADR",
+   "VLO": "Valero Energy",
+   "WMB": "Williams Companies",
+   "XOM": "ExxonMobil"
+  },
+  "Butterfly List / Pharma & MedTech": {
+   "ABBV": "AbbVie",
+   "AMGN": "Amgen",
+   "AZN": "AstraZeneca",
+   "BDX": "Becton Dickinson",
+   "BMY": "Bristol Myers Squibb",
+   "GILD": "Gilead Sciences",
+   "JNJ": "Johnson & Johnson",
+   "LLY": "Eli Lilly",
+   "MRK": "Merck",
+   "NVO": "Novo Nordisk",
+   "PFE": "Pfizer",
+   "SYK": "Stryker",
+   "ZBH": "Zimmer Biomet"
+  },
+  "Butterfly List / Photonics & Optical": {
+   "AAOI": "Applied Optoelectronics",
+   "APH": "Amphenol",
+   "AXTI": "AXT Inc",
+   "CIEN": "Ciena",
+   "COHR": "Coherent",
+   "GLW": "Corning",
+   "HIMX": "Himax Technologies",
+   "IPGP": "IPG Photonics",
+   "LITE": "Lumentum",
+   "LPTH": "LightPath Technologies",
+   "LSCC": "Lattice Semiconductor",
+   "MKSI": "MKS Instruments",
+   "MTSI": "MACOM Technology Solutions",
+   "MVIS": "MicroVision",
+   "OLED": "Universal Display",
+   "OSIS": "OSI Systems",
+   "POET": "POET Technologies",
+   "VIAV": "Viavi Solutions"
+  },
+  "Butterfly List / Power & Data Centers": {
+   "ANET": "Arista Networks",
+   "CARR": "Carrier Global",
+   "CLS": "Celestica",
+   "DELL": "Dell Technologies",
+   "EQIX": "Equinix",
+   "FIX": "Comfort Systems USA",
+   "HPE": "Hewlett Packard Enterprise",
+   "HUBB": "Hubbell",
+   "JBL": "Jabil",
+   "MOD": "Modine Manufacturing",
+   "MYRG": "MYR Group",
+   "POWI": "Power Integrations",
+   "POWL": "Powell Industries",
+   "PWR": "Quanta Services",
+   "SMCI": "Super Micro Computer",
+   "VRT": "Vertiv Holdings"
+  },
+  "Butterfly List / Quantum Computing": {
+   "AMAT": "Applied Materials",
+   "INFQ": "Infleqtion",
+   "INTC": "Intel",
+   "IONQ": "IonQ",
+   "QBTS": "D-Wave Quantum",
+   "QUBT": "Quantum Computing Inc",
+   "RGTI": "Rigetti Computing"
+  },
+  "Butterfly List / Real Estate & REITs": {
+   "AMT": "American Tower",
+   "ARE": "Alexandria Real Estate Equities",
+   "CCI": "Crown Castle",
+   "CUBE": "CubeSmart",
+   "EXR": "Extra Space Storage",
+   "IIPR": "Innovative Industrial Properties",
+   "IRM": "Iron Mountain",
+   "KIM": "Kimco Realty",
+   "MAA": "Mid-America Apartment Communities",
+   "O": "Realty Income",
+   "PLD": "Prologis",
+   "PSA": "Public Storage",
+   "REG": "Regency Centers",
+   "REXR": "Rexford Industrial Realty",
+   "SBAC": "SBA Communications",
+   "SPG": "Simon Property",
+   "STAG": "STAG Industrial",
+   "VICI": "VICI Properties",
+   "VMRK": "Vivmark Residential",
+   "VTR": "Ventas",
+   "WELL": "Welltower"
+  },
+  "Butterfly List / Robotics & Automation": {
+   "ACMR": "ACM Research",
+   "AEIS": "Advanced Energy Industries",
+   "AME": "AMETEK",
+   "AZTA": "Azenta",
+   "CGNX": "Cognex",
+   "COHU": "Cohu",
+   "EMR": "Emerson Electric",
+   "ENTG": "Entegris",
+   "FORM": "FormFactor",
+   "IOT": "Samsara",
+   "IR": "Ingersoll Rand",
+   "KSCP": "Knightscope",
+   "NOVT": "Novanta",
+   "ONTO": "Onto Innovation",
+   "PH": "Parker Hannifin",
+   "ROK": "Rockwell Automation",
+   "RRX": "Regal Rexnord",
+   "SERV": "Serve Robotics",
+   "SYM": "Symbotic",
+   "TER": "Teradyne",
+   "ZBRA": "Zebra Technologies"
+  },
+  "Butterfly List / Semiconductors": {
+   "ADI": "Analog Devices",
+   "ALAB": "Astera Labs",
+   "AMD": "Advanced Micro Devices",
+   "ARM": "Arm Holdings",
+   "ASML": "ASML Holding",
+   "AVGO": "Broadcom",
+   "KLAC": "KLA Corp",
+   "LRCX": "Lam Research",
+   "MCHP": "Microchip Technology",
+   "MPWR": "Monolithic Power Systems",
+   "MRVL": "Marvell Technology",
+   "MU": "Micron Technology",
+   "NXPI": "NXP Semiconductors",
+   "ON": "ON Semiconductor",
+   "QCOM": "Qualcomm",
+   "SKHY": "SK hynix ADR",
+   "SNDK": "SanDisk",
+   "STM": "STMicroelectronics",
+   "SWKS": "Skyworks Solutions",
+   "TSM": "Taiwan Semiconductor",
+   "TXN": "Texas Instruments"
+  },
+  "Butterfly List / Software & Cloud": {
+   "ADBE": "Adobe",
+   "APPF": "AppFolio",
+   "BILL": "BILL Holdings",
+   "BOX": "Box",
+   "CRM": "Salesforce",
+   "DDOG": "Datadog",
+   "DOCN": "DigitalOcean",
+   "GTLB": "GitLab",
+   "HUBS": "HubSpot",
+   "MDB": "MongoDB",
+   "NOW": "ServiceNow",
+   "PATH": "UiPath",
+   "PCOR": "Procore Technologies",
+   "PCTY": "Paylocity",
+   "SNOW": "Snowflake",
+   "TEAM": "Atlassian",
+   "TWLO": "Twilio",
+   "U": "Unity Software",
+   "VEEV": "Veeva Systems",
+   "WDAY": "Workday",
+   "ZM": "Zoom Communications"
+  },
+  "Butterfly List / Space & Satellites": {
+   "ASTS": "AST SpaceMobile",
+   "ATRO": "Astronics",
+   "BKSY": "BlackSky Technology",
+   "ECHO": "EchoStar",
+   "GSAT": "Globalstar",
+   "IRDM": "Iridium Communications",
+   "LUNR": "Intuitive Machines",
+   "MNTS": "Momentus",
+   "PL": "Planet Labs",
+   "RDW": "Redwire",
+   "RKLB": "Rocket Lab",
+   "SATL": "Satellogic",
+   "SPCE": "Virgin Galactic",
+   "SPCX": "SpaceX",
+   "SPIR": "Spire Global",
+   "VSAT": "Viasat"
+  },
+  "Butterfly List / Traditional Finance": {
+   "ALL": "Allstate",
+   "ALLY": "Ally Financial",
+   "AXP": "American Express",
+   "BAC": "Bank of America",
+   "BLK": "BlackRock",
+   "BRK-B": "Berkshire Hathaway",
+   "C": "Citigroup",
+   "CFG": "Citizens Financial",
+   "CME": "CME Group",
+   "COF": "Capital One",
+   "FITB": "Fifth Third Bancorp",
+   "GS": "Goldman Sachs",
+   "HBAN": "Huntington Bancshares",
+   "JPM": "JPMorgan Chase",
+   "KEY": "KeyCorp",
+   "MA": "Mastercard",
+   "MET": "MetLife",
+   "MS": "Morgan Stanley",
+   "PGR": "Progressive",
+   "PNC": "PNC Financial",
+   "PRU": "Prudential Financial",
+   "RF": "Regions Financial",
+   "SCHW": "Charles Schwab",
+   "SYF": "Synchrony Financial",
+   "TRV": "Travelers",
+   "V": "Visa",
+   "WFC": "Wells Fargo"
+  },
+  "Butterfly List / Travel & Hospitality": {
+   "AAL": "American Airlines",
+   "ABNB": "Airbnb",
+   "ALK": "Alaska Air",
+   "BKNG": "Booking Holdings",
+   "CCL": "Carnival",
+   "CHH": "Choice Hotels",
+   "DAL": "Delta Air Lines",
+   "EXPE": "Expedia",
+   "H": "Hyatt Hotels",
+   "HLT": "Hilton Worldwide",
+   "IHG": "IHG Hotels & Resorts",
+   "JBLU": "JetBlue",
+   "LUV": "Southwest Airlines",
+   "MAR": "Marriott International",
+   "RCL": "Royal Caribbean",
+   "RYAAY": "Ryanair ADR",
+   "TNL": "Travel + Leisure",
+   "TRIP": "Tripadvisor",
+   "UAL": "United Airlines",
+   "VAC": "Marriott Vacations",
+   "WH": "Wyndham Hotels"
+  },
+  "Consumer & E-commerce": {
+   "TJX": "TJX Companies"
+  },
+  "Cybersecurity": {
+   "DXC": "DXC Technology"
+  },
+  "EV, Battery & Autonomy": {
+   "LEA": "Lear Corp",
+   "MGA": "Magna International"
+  },
+  "Photonics & Optical": {
+   "CRUS": "Cirrus Logic"
+  },
+  "Power & Data Centers": {
+   "NOK": "Nokia Corporation ADR"
+  },
+  "Real Estate & REITs": {
+   "CBRE": "CBRE Group"
+  },
+  "Russell 3000 / Basic Materials": {
+   "CDE": "COEUR MINING INC",
+   "FBIN": "FORTUNE BRANDS INNOVATIONS INC",
+   "IP": "INTERNATIONAL PAPER",
+   "LPX": "LOUISIANA PACIFIC CORP",
+   "SCCO": "SOUTHERN COPPER CORP",
+   "SLVM": "SYLVAMO CORP",
+   "UFPI": "UFP INDUSTRIES INC"
+  },
+  "Russell 3000 / Consumer Discretionary": {
+   "PFGC": "PERFORMANCE FOOD GROUP",
+   "PG": "PROCTER & GAMBLE",
+   "SYY": "SYSCO CORP"
+  },
+  "Russell 3000 / Consumer Staples": {
+   "ACI": "ALBERTSONS COMPANY INC CLASS A",
+   "ADM": "ARCHER DANIELS MIDLAND",
+   "BG": "BUNGE GLOBAL SA",
+   "CTVA": "CORTEVA INC",
+   "CVS": "CVS HEALTH CORP",
+   "JBS": "JBS N V NV CLASS A",
+   "KDP": "KEURIG DR PEPPER INC",
+   "KO": "COCA-COLA",
+   "KR": "KROGER",
+   "MDLZ": "MONDELEZ INTERNATIONAL INC CLASS A",
+   "MNST": "MONSTER BEVERAGE CORP",
+   "PEP": "PEPSICO INC"
+  },
+  "Russell 3000 / Energy": {
+   "WKC": "WORLD KINECT CORP"
+  },
+  "Russell 3000 / Finance": {
+   "BNY": "BANK OF NEW YORK MELLON CORP",
+   "BX": "BLACKSTONE INC",
+   "IBKR": "INTERACTIVE BROKERS GROUP INC CLAS",
+   "KKR": "KKR AND CO INC",
+   "MRSH": "MARSH INC",
+   "SNEX": "STONEX GROUP INC",
+   "USB": "US BANCORP"
+  },
+  "Russell 3000 / Health Care": {
+   "CAH": "CARDINAL HEALTH INC",
+   "CI": "CIGNA",
+   "CNC": "CENTENE CORP",
+   "COR": "CENCORA INC",
+   "ELV": "ELEVANCE HEALTH INC",
+   "HCA": "HCA HEALTHCARE INC",
+   "MCK": "MCKESSON CORP",
+   "MO": "ALTRIA GROUP INC",
+   "PM": "PHILIP MORRIS INTERNATIONAL INC",
+   "UNH": "UNITEDHEALTH GROUP INC"
+  },
+  "Russell 3000 / Industrials": {
+   "ADP": "AUTOMATIC DATA PROCESSING INC",
+   "CMI": "CUMMINS INC",
+   "F": "FORD MOTOR CO",
+   "GM": "GENERAL MOTORS",
+   "UNP": "UNION PACIFIC CORP"
+  },
+  "Russell 3000 / Miscellaneous": {
+   "DBD": "DIEBOLD NIXDORF INC",
+   "DLB": "DOLBY LABORATORIES INC CLASS A",
+   "ENR": "ENERGIZER HOLDINGS INC",
+   "FERG": "FERGUSON ENTERPRISES INC",
+   "IDCC": "INTERDIGITAL INC",
+   "NATL": "NCR ATLEOS CORP",
+   "SPB": "SPECTRUM BRANDS HOLDINGS INC",
+   "TE": "T1 ENERGY INC",
+   "VYX": "NCR VOYIX CORP"
+  },
+  "Russell 3000 / Real Estate": {
+   "BXP": "BXP INC",
+   "DOC": "HEALTHPEAK PROPERTIES INC",
+   "GHC": "GRAHAM HOLDINGS COMPANY CLASS B",
+   "LAMR": "LAMAR ADVERTISING COMPANY CLAS",
+   "LINE": "LINEAGE INC",
+   "NLY": "ANNALY CAPITAL MANAGEMENT REIT INC",
+   "WPC": "W. P. CAREY REIT INC",
+   "WY": "WEYERHAEUSER REIT"
+  },
+  "Russell 3000 / Technology": {
+   "ARW": "ARROW ELECTRONICS INC",
+   "CDNS": "CADENCE DESIGN SYSTEMS INC",
+   "GOOGL": "ALPHABET INC CLASS A",
+   "INGM": "INGRAM MICRO HOLDING CORP",
+   "INTU": "INTUIT INC",
+   "MSI": "MOTOROLA SOLUTIONS INC",
+   "SNPS": "SYNOPSYS INC",
+   "SNX": "TD SYNNEX CORP"
+  },
+  "Russell 3000 / Telecommunications": {
+   "LUMN": "LUMEN TECHNOLOGIES INC",
+   "OPTU": "OPTIMUM COMMUNICATIONS INC CLASS A"
+  },
+  "Russell 3000 / Uncategorised": {
+   "AUGO": "AURA MINERALS INC",
+   "BELFB": "BEL FUSE INC CLASS B",
+   "BF-A": "BROWN FORMAN CORP CLASS A",
+   "DEC": "DIVERSIFIED ENERGY COMPANY",
+   "GEF": "GREIF INC CLASS A"
+  },
+  "Russell 3000 / Utilities": {
+   "AEP": "AMERICAN ELECTRIC POWER INC",
+   "DUK": "DUKE ENERGY CORP",
+   "PCG": "PG&E CORP",
+   "RSG": "REPUBLIC SERVICES INC",
+   "SO": "SOUTHERN",
+   "WM": "WASTE MANAGEMENT INC"
+  },
+  "Software & Cloud": {
+   "MSCI": "MSCI Inc"
+  }
+ },
+ "earnings_calendar": {
+  "enabled": true,
+  "lookahead_days": 7,
+  "source": "nasdaq_public_calendar",
+  "timeout_seconds": 8.0
+ },
+ "emit_no_fresh_opportunities": false,
+ "emit_run_summary": false,
+ "fetch_timeout_seconds": 5.0,
+ "high_liquidity_us_top50_path": "basket.json",
+ "inactive_symbols": {
+  "FISV": {
+   "name": "Fiserv Inc."
+  },
+  "HOLX": {
+   "name": "Hologic Inc."
+  },
+  "ANY": {
+   "name": "ANY"
+  },
+  "ATKR": {
+   "name": "ATKR"
+  },
+  "PSKY": {
+   "name": "PSKY"
+  },
+  "QRVO": {
+   "name": "QRVO"
+  },
+  "WBD": {
+   "name": "WBD"
+  },
+  "AGLT": {
+   "name": "AGLT"
+  },
+  "STEM": {
+   "name": "STEM"
+  }
+ },
+ "market_half_days": {
+  "US": [
+   {
+    "close": "13:00",
+    "date": "2026-11-27",
+    "label": "Day after Thanksgiving early close"
+   },
+   {
+    "close": "13:00",
+    "date": "2026-12-24",
+    "label": "Christmas Eve early close"
+   },
+   {
+    "close": "13:00",
+    "date": "2027-11-26",
+    "label": "Day after Thanksgiving early close"
+   },
+   {
+    "close": "13:00",
+    "date": "2028-07-03",
+    "label": "Independence Day early close"
+   },
+   {
+    "close": "13:00",
+    "date": "2028-11-24",
+    "label": "Day after Thanksgiving early close"
+   }
+  ]
+ },
+ "market_holidays": {
+  "US": [
+   "2026-01-01",
+   "2026-01-19",
+   "2026-02-16",
+   "2026-04-03",
+   "2026-05-25",
+   "2026-06-19",
+   "2026-07-03",
+   "2026-09-07",
+   "2026-11-26",
+   "2026-12-25",
+   "2027-01-01",
+   "2027-01-18",
+   "2027-02-15",
+   "2027-03-26",
+   "2027-05-31",
+   "2027-06-18",
+   "2027-07-05",
+   "2027-09-06",
+   "2027-11-25",
+   "2027-12-24",
+   "2028-01-17",
+   "2028-02-21",
+   "2028-04-14",
+   "2028-05-29",
+   "2028-06-19",
+   "2028-07-04",
+   "2028-09-04",
+   "2028-11-23",
+   "2028-12-25"
+  ]
+ },
+ "market_hours_enabled": true,
+ "market_schedule_notices": {
+  "enabled": false
+ },
+ "max_workers": 64,
+ "min_passing_elements_per_opportunity": 3,
+ "prospective_listing_promotion": {
+  "enabled": true,
+  "min_daily_bars": 5,
+  "policy": "On each run, promote prospective IPO/ADR tickers into active monitoring only after Yahoo returns at least 5 valid daily bars."
+ },
+ "prospective_listings": {},
+ "request_sleep_seconds": 0.0,
+ "reset_above": 28.0,
+ "runtime_optimization": {
+  "batch_cooldown_seconds": 0.35,
+  "batch_size": 192,
+  "canonical_ohlcv_ranges": {
+   "1d": "2y",
+   "1h": "1y",
+   "1mo": "20y",
+   "1wk": "10y",
+   "30m": "60d"
+  },
+  "enabled": true,
+  "full_list_every_run": true,
+  "note": "Every scheduled Butterfly run evaluates every active Butterfly List symbol. Batches are bounded and separated by a short cooldown to reduce upstream rate pressure without omitting symbols. Per symbol, every signal family shares one maximum-lookback OHLCV source per provider interval; shorter views are derived locally.",
+  "run_all_timeframes_every_run": true,
+  "run_all_timeframes_note": "All configured signal timeframes are evaluated for every active Butterfly List symbol on every active market-window run.",
+  "strategy": "full_list_cooldown"
+ },
+ "sector_report": {
+  "enabled": true,
+  "include_pass_only_sectors": false,
+  "include_zero_opportunity_sectors": false,
+  "max_sectors": 50,
+  "policy": "When a run summary is emitted, report only sectors with eligible opportunities by default; suppress zero-opportunity sectors to avoid noisy summaries."
+ },
+ "signals": {
+  "ema": {
+   "assessment_times_by_market": {
+    "KR": [
+     {
+      "label": "midday",
+      "time": "12:00"
+     },
+     {
+      "label": "preclose",
+      "time": "15:30"
+     }
+    ],
+    "TW": [
+     {
+      "label": "midday",
+      "time": "12:00"
+     },
+     {
+      "label": "preclose",
+      "time": "13:30"
+     }
+    ],
+    "US": [
+     {
+      "label": "midday",
+      "time": "12:30"
+     },
+     {
+      "label": "preclose",
+      "time": "15:30"
+     }
+    ]
+   },
+   "assessment_tolerance_minutes": 12,
+   "check_policy": "All configured timeframes run on every active market-window run.",
+   "continuous_assessment_label": "continuous",
+   "ema200_flat_tolerance": 0.02,
+   "enabled": true,
+   "evaluation": "twice-daily assessment after intraday data capture",
+   "hourly_capture": true,
+   "interval": "1h",
+   "max_spread": 2.0,
+   "max_spread_pct": 2.82,
+   "periods": [
+    9,
+    200
+   ],
+   "range": "60d",
+   "require_price_above_ema9": true,
+   "require_spread_compression": true,
+   "reset_spread": 3.0,
+   "reset_spread_pct": 4.23,
+   "run_all_timeframes_every_run": true,
+   "spread_mode": "percent_of_price",
+   "status": "active",
+   "template": "AMKR June 9 2026 15:30 close $70.95; $1=1.4094%, $2=2.8189%",
+   "template_max_dollar_spread": 2.0,
+   "template_price": 70.95,
+   "template_symbol": "AMKR",
+   "timeframes": [
+    {
+     "id": "30m",
+     "interval": "30m",
+     "label": "30-minute",
+     "range": "60d"
+    },
+    {
+     "id": "1h",
+     "interval": "1h",
+     "label": "1-hour",
+     "range": "60d"
+    },
+    {
+     "id": "4h",
+     "interval": "4h",
+     "label": "4-hour",
+     "range": "1y"
+    },
+    {
+     "id": "1d",
+     "interval": "1d",
+     "label": "daily",
+     "range": "2y"
+    },
+    {
+     "id": "1w",
+     "interval": "1wk",
+     "label": "weekly",
+     "range": "10y"
+    },
+    {
+     "id": "1m",
+     "interval": "1mo",
+     "label": "monthly",
+     "range": "20y"
+    }
+   ]
+  },
+  "monthly_ema_touch": {
+   "alert_policy": "Trigger once per timeframe bar when high/low touches the 9EMA and close remains near support; final delivery still requires 2+ passing checks.",
+   "check_policy": "All configured timeframes run on every active market-window run; monthly-bar debouncing prevents repeat monthly touch spam.",
+   "enabled": true,
+   "interval": "1mo",
+   "max_touch_distance_pct": 2.0,
+   "min_bars": 10,
+   "period": 9,
+   "range": "10y",
+   "reset_distance_pct": 2.0,
+   "run_all_timeframes_every_run": true,
+   "status": "active",
+   "timeframe": "1mo",
+   "timeframes": [
+    {
+     "id": "30m",
+     "interval": "30m",
+     "label": "30-minute",
+     "min_bars": 30,
+     "range": "60d"
+    },
+    {
+     "id": "1h",
+     "interval": "1h",
+     "label": "1-hour",
+     "min_bars": 30,
+     "range": "60d"
+    },
+    {
+     "id": "4h",
+     "interval": "4h",
+     "label": "4-hour",
+     "min_bars": 30,
+     "range": "1y"
+    },
+    {
+     "id": "1d",
+     "interval": "1d",
+     "label": "daily",
+     "min_bars": 30,
+     "range": "1y"
+    },
+    {
+     "id": "1w",
+     "interval": "1wk",
+     "label": "weekly",
+     "min_bars": 30,
+     "range": "5y"
+    },
+    {
+     "id": "1m",
+     "interval": "1mo",
+     "label": "monthly",
+     "min_bars": 10,
+     "range": "10y"
+    }
+   ],
+   "touch_tolerance_pct": 0.5
+  },
+  "moving_average_strength": {
+   "alert_policy": "Strength is context only: display it with an eligible RSI/EMA/volume setup, but do not count it toward qualification or Top 6 rank.",
+   "check_policy": "Daily by default; runs during market check windows when run_all_timeframes_every_run is true.",
+   "counts_toward_confluence": false,
+   "description": "Trend-strength context: close above both the 50-period and 200-period simple moving averages is displayed, but does not qualify or rank an opportunity by itself.",
+   "emit_while_active": true,
+   "enabled": true,
+   "long_period": 200,
+   "periods": [
+    50,
+    200
+   ],
+   "run_all_timeframes_every_run": true,
+   "short_period": 50,
+   "status": "active",
+   "timeframes": [
+    {
+     "id": "1d",
+     "interval": "1d",
+     "label": "daily",
+     "min_bars": 220,
+     "range": "2y"
+    }
+   ]
+  },
+  "rsi": {
+   "alert_policy": "Bearish/oversold RSI <= threshold check is disabled; RSI progression/reclaim may still contribute to confluence.",
+   "companion_signals": [
+    "EMA",
+    "VOLUME"
+   ],
+   "daily_check_times_by_market": {
+    "KR": [
+     {
+      "label": "daily",
+      "time": "15:30"
+     }
+    ],
+    "TW": [
+     {
+      "label": "daily",
+      "time": "13:30"
+     }
+    ],
+    "US": [
+     {
+      "label": "daily",
+      "time": "15:30"
+     }
+    ]
+   },
+   "daily_check_tolerance_minutes": 12,
+   "daily_run_policy": "all_configured_timeframes_every_active_market_run",
+   "enabled": true,
+   "oversold": {
+    "description": "Bearish/oversold RSI <= threshold check is disabled; keep RSI progression/reclaim enabled.",
+    "enabled": false,
+    "status": "disabled_by_user"
+   },
+   "period": 14,
+   "progression": {
+    "base_level": 30.0,
+    "check_policy": "All configured RSI progression timeframes run on every active market-window run; the monthly reclaim is the highest-priority Top 6 leading signal.",
+    "description": "Detect RSI progression/reclaim upward from level 30, analogous to EMA trend-up checks.",
+    "enabled": true,
+    "lookback_bars": 8,
+    "reclaim_level": 30.0,
+    "require_companion_signal": false,
+    "reset_below": 28.0,
+    "run_all_timeframes_every_run": true,
+    "timeframes": [
+     "30m",
+     "1h",
+     "4h",
+     "1d",
+     "1w",
+     "1m"
+    ],
+    "trend_bars": 3
+   },
+   "relative_spy": {
+    "benchmark": "SPY",
+    "description": "For Non-Top-50 alerts, require symbol RSI to exceed SPY RSI on the same timeframe. Top-50 alerts remain allowed either way, but RSI>SPY is displayed and ranked as relative strength. Also display RSI vs MAGS under Relative RSI to show performance against Magnificent-7 leadership.",
+    "enabled": true,
+    "extra_benchmarks": [
+     "MAGS"
+    ],
+    "non_top50_requires_rsi_above_benchmark": true,
+    "top50_pass_adds_relative_strength_rank_boost": true,
+    "top50_requires_rsi_above_benchmark": false
+   },
+   "require_companion_signal": true,
+   "reset_above": 28.0,
+   "run_all_timeframes_every_run": true,
+   "status": "progression_only_oversold_disabled",
+   "threshold": 25.0,
+   "timeframes": [
+    "30m",
+    "1h",
+    "4h",
+    "1d",
+    "1w",
+    "1m"
+   ]
+  },
+  "volume": {
+   "check_policy": "All configured volume timeframes run on every active market-window run.",
+   "daily_check_times_by_market": {
+    "KR": [
+     {
+      "label": "daily",
+      "time": "15:30"
+     }
+    ],
+    "TW": [
+     {
+      "label": "daily",
+      "time": "13:30"
+     }
+    ],
+    "US": [
+     {
+      "label": "daily",
+      "time": "15:30"
+     }
+    ]
+   },
+   "daily_check_tolerance_minutes": 12,
+   "enabled": true,
+   "high_liquidity_us_top50_basket_path": "butterfly_active_us_top50_volume_basket.json",
+   "high_liquidity_us_top50_boost": true,
+   "lookback_bars": 20,
+   "max_price_drop_pct": 1.5,
+   "min_relative_volume": 1.6,
+   "ranking_policy": "Volume expansion is boosted in the High Liquidity US Top 50 basket after backtest showed the strongest liquid-basket edge.",
+   "require_rising_trend": true,
+   "reset_relative_volume_below": 1.2,
+   "run_all_timeframes_every_run": true,
+   "timeframes": [
+    "30m",
+    "1h",
+    "4h",
+    "1d",
+    "1w",
+    "1m"
+   ],
+   "trend_bars": 3
+  }
+ },
+ "threshold": 25.0,
+ "tickers": {
+  "HPQ": "HP Inc."
+ },
+ "top_six_ranking": {
+  "display_count": 12,
+  "freshness": {
+   "enable_fresh_technical_leads": true,
+   "min_new_confirmation_checks": 2,
+   "min_new_technical_checks": 2,
+   "policy": "A material primary upgrade requires two newly triggered countable confirmation checks in the current run. A fresh technical opportunity independently requires 3+ current active checks and two newly triggered countable checks in the current run. The per-symbol cooldown prevents repetitive re-alerting without suppressing a newly fired monthly RSI primary.",
+   "realert_cooldown_hours": 72
+  },
+  "policy": "Lead-discovery Top 12: display either a qualified monthly-RSI primary lead or a fresh multi-timeframe technical opportunity. A primary lead needs a newly triggered monthly primary or two new current-run confirmations. A technical opportunity needs current 3+ check confluence plus at least two newly triggered countable checks in the current run. Confirmation-only and technical re-alerts have a 72-hour per-symbol cooldown; a new monthly primary overrides it. Unchanged active names stay silent. Full eligible records remain in the audit log for reports and research.",
+  "signal_weights": {
+   "ema_compression_30m": 8,
+   "hourly_ema_touch": 20,
+   "monthly_rsi_progression": 100,
+   "volume_30m": 12
+  }
+ }
+}

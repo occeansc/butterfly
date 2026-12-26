@@ -4,11 +4,11 @@
       "period": "weekly",
       "available": true,
       "leadership_names": "30",
-      "leadership_note": "of 426 eligible non-REIT tickers",
-      "observed_scans": "15",
-      "coverage": "2026-12-14 to 2026-12-18 (5 observation dates).",
-      "eligible_observations": "1,623",
-      "top_leader": "GSAT"
+      "leadership_note": "of 118 eligible non-REIT tickers",
+      "observed_scans": "12",
+      "coverage": "2026-12-21 to 2026-12-24 (4 observation dates).",
+      "eligible_observations": "355",
+      "top_leader": "MRK"
     },
     {
       "period": "monthly",
