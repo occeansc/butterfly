@@ -1,7 +1,7 @@
 """Shared page shell for every Butterfly view."""
 from __future__ import annotations
 
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 
 _SHORT_WORDS = {"INC", "CO", "THE", "OF", "AND", "NEW", "AIR", "GAS", "OIL"}
 
@@ -43,6 +43,8 @@ def shell(*, page: str, title: str, heading: str, body: str, root: str, stamp: s
         f'<link rel="manifest" href="{root}manifest.webmanifest"><link rel="apple-touch-icon" href="{root}apple-touch-icon.png">'
         f'<link rel="icon" href="{root}favicon.ico" sizes="any">'
         f'<link rel="preload" href="{root}assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>'
+        f'<link rel="preload" href="{root}assets/fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>'
+        '<style>html{background:#f4f5f7}html.dark{background:#0a0d13}body{margin:0}</style>'
         "<script>try{var t=localStorage.getItem('butterfly-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>"
         f'<link rel="stylesheet" href="{root}assets/app.css?v={VERSION}">'
         f'</head><body data-page="{page}" data-root="{root}"><div class="safe-top" aria-hidden="true"></div>'
