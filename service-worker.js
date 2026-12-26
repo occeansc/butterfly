@@ -1,4 +1,4 @@
-const CACHE='butterfly-1.0.0-202612260247';
+const CACHE='butterfly-1.0.0-202612260307';
 const CORE=['./','./offline.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./leadership/','./leads/'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(CORE.map(u=>c.add(u)))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
