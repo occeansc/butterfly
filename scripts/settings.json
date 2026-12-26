@@ -50,7 +50,7 @@
       "activation": {
         "kind": "every_trading_day"
       },
-      "status": "Updated through today\u2019s close \u00b7 finalises Friday"
+      "status": "Week to date \u00b7 final Friday"
     },
     "monthly": {
       "id": "1m",
@@ -60,7 +60,7 @@
       "activation": {
         "kind": "every_trading_day"
       },
-      "status": "Updated through today\u2019s close \u00b7 finalises at month-end"
+      "status": "Month to date \u00b7 final at month end"
     },
     "quarterly": {
       "id": "1q",

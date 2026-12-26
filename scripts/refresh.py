@@ -37,10 +37,7 @@ def context_for(now_et):
     return "Post-close research snapshot from the completed regular session."
 
 def normalised(html):
-    html = re.sub(r"Butterfly Treasure Hunt — [^<]+", "Butterfly Treasure Hunt", html)
-    html = re.sub(r"<span>\d{4}-\d{2}-\d{2} [^<]+</span>", "<span>DATE</span>", html, count=1)
-    html = re.sub(r"Last updated: [^<]+", "Last updated: DATE", html)
-    return html
+    return re.sub(r"<time data-asof>[^<]*</time>", "<time data-asof></time>", html)
 
 def refresh_snapshot(args) -> int:
     cfg = json.loads((SCRIPTS / "config.json").read_text())
@@ -66,7 +63,7 @@ def refresh_snapshot(args) -> int:
     print(run.stdout.strip())
     html = tmp.read_text(encoding="utf-8")
     match = re.search(r"<strong>(\d+)/(\d+)</strong>", html)
-    ok = len(html) > 50000 and "Butterfly Treasure Hunt" in html and match \
+    ok = 'id="findings"' in html and html.rstrip().endswith("</html>") and match \
         and int(match.group(2)) >= 400 and int(match.group(1)) / int(match.group(2)) >= 0.80
     if not ok:
         print(f"::warning::Refresh coverage check failed ({match.groups() if match else 'no coverage'}); keeping last good snapshot.")

@@ -1497,13 +1497,13 @@ def format_top_six(summary: Dict[str, Any]) -> str:
     target_count = max(1, int(summary.get("top_display_count", 12)))
     if not rows:
         return ""
-    lines = [f"🦋 New / upgraded leads — {len(rows)}"]
+    lines = [f"🦋 New / upgraded leads: {len(rows)}"]
     for position, row in enumerate(rows, 1):
         liquidity = " · Top 50" if row.get("high_liquidity") else ""
         leading = f" · {' + '.join(row['leading_signals'])}" if row.get("leading_signals") else ""
         freshness = f" · {row.get('freshness_label')}" if row.get("freshness_label") else ""
         lines.append(
-            f"{position}. ${row['symbol']} — {row['display_name']} "
+            f"{position}. ${row['symbol']}: {row['display_name']} "
             f"· {int(row['passed_checks'])} checks{freshness}{leading}{liquidity}"
         )
     return "\n".join(lines)
@@ -1788,7 +1788,7 @@ def format_sector_alerts(
         return label + ": " + " | ".join(cleaned)
 
     def render_opportunity(row: Dict[str, Any]) -> str:
-        lines = [f"${row['symbol']} — {row['display_name']}"]
+        lines = [f"${row['symbol']}: {row['display_name']}"]
         if row["rsi_lines"]:
             lines.append(render_check_block("RSI", row["rsi_lines"], "RSI: "))
         if row["ema_lines"]:
@@ -1847,7 +1847,7 @@ def format_sector_alerts(
             header_parts.append(f"{strength_count} MA↑")
         if multi_count:
             header_parts.append(f"{multi_count} multi")
-        header = f"## Top 50 Most Liquid — showing {len(top50_selected)}/{len(high_liquidity_ranked)}"
+        header = f"## Top 50 Most Liquid: showing {len(top50_selected)}/{len(high_liquidity_ranked)}"
         if header_parts:
             header += " (" + ", ".join(header_parts) + ")"
         body = "\n\n".join(render_opportunity(r) for r in top50_selected)
@@ -1856,7 +1856,7 @@ def format_sector_alerts(
             body += f"\n\n… {omitted_top50} more Top 50 liquid names"
         sections.append(f"{header}\n\n{body}")
     elif show_high_liquidity_empty:
-        sections.append("## Top 50 Most Liquid — none in this alert")
+        sections.append("## Top 50 Most Liquid: none in this alert")
 
     max_total = effective_max_total
     selected_by_sector: Dict[str, List[Dict[str, Any]]] = {}
@@ -1899,7 +1899,7 @@ def format_sector_alerts(
             header_parts.append(f"{triple_count} triple")
         if dual_count:
             header_parts.append(f"{dual_count} multi")
-        header = f"## {idx}. {sector} — showing {len(rows)}/{total_rows} {noun}"
+        header = f"## {idx}. {sector}: showing {len(rows)}/{total_rows} {noun}"
         if total_rows > 5:
             header += " 🌊 Sector Tide"
         if header_parts:
@@ -3177,7 +3177,7 @@ def generate_market_schedule_notices(cfg: Dict[str, Any], state: Dict[str, Any],
                 close_time = event.get("close", "13:00")
                 messages.append(
                     f"🦋 Butterfly Market Notice\n"
-                    f"{market}: upcoming half day / early close ({event['date']}) — core session closes {close_time} local time.\n"
+                    f"{market}: upcoming half day / early close ({event['date']}): core session closes {close_time} local time.\n"
                     f"Butterfly will only run {market} alerts during the active session."
                 )
             sent[key] = now_dt.strftime("%Y-%m-%d %H:%M UTC")
@@ -3435,7 +3435,7 @@ def main() -> int:
     if printed_blocks:
         print("\n\n".join(printed_blocks))
     elif errors and len(errors) >= max(3, len(tickers)):
-        print("Butterfly data warning: many symbols failed — " + "; ".join(errors[:8]))
+        print("Butterfly data warning: many symbols failed: " + "; ".join(errors[:8]))
     elif not delivered_notices and active_markets and bool(cfg.get("emit_no_fresh_opportunities", False)):
         active_signals = []
         if rsi_enabled:
@@ -3449,7 +3449,7 @@ def main() -> int:
         signal_label = "/".join(active_signals) if active_signals else "signal"
         market_label = "/".join(active_markets)
         market_word = "markets" if len(active_markets) > 1 else "market"
-        print(f"🦋 Butterfly: no fresh {signal_label} opportunities this run — {market_label} {market_word} active.")
+        print(f"🦋 Butterfly: no fresh {signal_label} opportunities this run: {market_label} {market_word} active.")
     return 0
 
 

@@ -9,8 +9,12 @@ from __future__ import annotations
 
 import html
 import json
+from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, Iterable
+from urllib.parse import quote
+
+from theme import display_name, shell
 
 BASE = Path(__file__).resolve().parent
 DEFAULT_OUTPUT = BASE.parent / "leads" / "index.html"
@@ -30,9 +34,38 @@ def label_status(row: Dict[str, Any]) -> str:
     return "Upgraded"
 
 
+FRAMES = {"30m": "30-Min", "1h": "1-Hour", "4h": "4-Hour", "1d": "Daily", "1w": "Weekly", "1m": "Monthly"}
+
+
 def evidence_tags(signals: Iterable[Any]) -> str:
-    tags = [f'<span class="tag">{esc(signal)}</span>' for signal in signals if str(signal).strip()]
-    return "".join(tags) or '<span class="muted">Evidence unavailable</span>'
+    words = {"New RSI↑ 1m": "New monthly RSI rise", "RSI↑ 1m": "Monthly RSI rising", "9EMA 1h": "9EMA 1-Hour",
+             "Vol 30m": "Volume 30-Min", "EMA cmp 30m": "EMA compression 30-Min"}
+    return "".join(f'<span class="tag">{esc(words.get(str(s), s))}</span>'
+                   for s in signals if str(s).strip() and s != "Fresh technical")
+
+
+def grouped_evidence(items: Iterable[Any]) -> list[tuple[str, str]]:
+    """Collapse "check · timeframe" entries into one line per check."""
+    found: Dict[str, set] = {}
+    for item in items:
+        check, _, frame = str(item).partition(" · ")
+        frame = frame.split("_")[0]
+        if check == "EMA compression" and frame == "monthly":
+            check, frame = "9EMA touch", "1m"
+        found.setdefault(check, set())
+        if frame in FRAMES:
+            found[check].add(frame)
+    order = list(FRAMES)
+    return [(check, ", ".join(FRAMES[f] for f in sorted(frames, key=order.index)) or "Active")
+            for check, frames in found.items()]
+
+
+def day_time(value: Any) -> str:
+    try:
+        when = datetime.strptime(str(value), "%Y-%m-%d %H:%M UTC")
+    except ValueError:
+        return str(value)
+    return f"{when.day} {when:%b %Y, %H:%M} UTC"
 
 
 def active_records(state: Dict[str, Any], symbol: Any) -> list[tuple[str, Dict[str, Any]]]:
@@ -82,36 +115,13 @@ def daily_200d_context(state: Dict[str, Any], symbol: Any) -> Dict[str, Any] | N
 
 
 def ma_200_tag(context: Dict[str, Any] | None) -> str:
-    if not isinstance(context, dict):
+    labels = {"above": ("Above 200D", "above"), "rising_above": ("Rising above 200D", "above"),
+              "rising_toward": ("Rising toward 200D", "toward"), "below": ("Below 200D", "below")}
+    if not isinstance(context, dict) or context.get("state") not in labels:
         return ""
-    labels = {
-        "above": "Above 200D",
-        "rising_above": "Rising above 200D",
-        "rising_toward": "Rising toward 200D",
-        "below": "Below 200D",
-    }
-    state = str(context.get("state") or "")
-    label = labels.get(state)
-    if not label:
-        return ""
-    try:
-        sma = float(context["sma_200"])
-        distance = float(context["distance_pct"])
-    except (KeyError, TypeError, ValueError):
-        return ""
-    progress_marks = {
-        "up": ("▲", "Improving relative to the daily 200D over five trading sessions"),
-        "down": ("▼", "Worsening relative to the daily 200D over five trading sessions"),
-    }
-    progress = str(context.get("progress") or "neutral")
-    marker = ""
-    if progress in progress_marks:
-        icon, progress_detail = progress_marks[progress]
-        marker = (f'<span class="ma-200-progress ma-200-progress-{progress}" aria-label="{esc(progress_detail)}" '
-                  f'title="{esc(progress_detail)}">{icon}</span>')
-    tone = "above" if state in {"above", "rising_above"} else "toward" if state == "rising_toward" else "below"
-    detail = f"Daily 200-day simple moving average ${sma:,.2f}; price {distance:+.2f}% from the 200D. Trend context only; not a lead qualification or rank input."
-    return f'<span class="ma-200-tag ma-{tone}" aria-label="{esc(detail)}" title="{esc(detail)}">{esc(label)}{marker}</span>'
+    label, tone = labels[context["state"]]
+    arrow = {"up": " ▲", "down": " ▼"}.get(str(context.get("progress")), "")
+    return f'<span class="tag {tone}">{label}{arrow}</span>'
 
 
 def display_name_map() -> Dict[str, str]:
@@ -129,10 +139,16 @@ def display_name_map() -> Dict[str, str]:
 
 
 def active_evidence_label(key: str) -> str:
-    """Turn a compact persisted alert key into a reader-facing evidence label."""
+    """Turn a persisted alert key into the monitor's "check · timeframe" form."""
     parts = key.split("|")[1:]
-    label = " · ".join(part.replace("9ema", "9EMA").replace("_", " ") for part in parts)
-    return label.replace("1d", "Daily").replace("1h", "1-Hour").replace("4h", "4-Hour").replace("1w", "Weekly").replace("1m", "Monthly").replace("30m", "30-Minute")
+    kind = parts[0] if parts else ""
+    if kind == "EMA":
+        detail = parts[1] if len(parts) > 1 else ""
+        if detail == "9ema_touch":
+            return f"9EMA touch · {parts[2]}" if len(parts) > 2 else "9EMA touch"
+        return f"EMA compression · {detail.split(':')[0]}"
+    names = {"RSI": "RSI oversold", "RSI_PROGRESS": "RSI progression", "VOLUME": "Volume expansion", "MA_STRENGTH": "MA strength"}
+    return names.get(kind, kind) + (f" · {parts[1]}" if len(parts) > 1 else "")
 
 
 def recent_active_leads(state: Dict[str, Any], limit: int = 3) -> list[Dict[str, Any]]:
@@ -165,35 +181,35 @@ def recent_active_leads(state: Dict[str, Any], limit: int = 3) -> list[Dict[str,
 
 
 def lead_card(row: Dict[str, Any]) -> str:
-    symbol = esc(row.get("symbol"))
-    name = esc(row.get("display_name"))
+    symbol = str(row.get("symbol") or "")
     checks = int(row.get("passed_checks") or 0)
     fresh = int(row.get("fresh_confirmation_count") or 0)
     status = label_status(row)
-    prior_checks = row.get("previous_checks")
-    first_seen = esc(row.get("first_seen_utc") or row.get("run_utc") or "This scan")
+    prior = row.get("previous_checks")
+    first_seen = day_time(row.get("first_seen_utc") or row.get("run_utc") or "This scan")
     if row.get("most_recent_qualified"):
-        change = f'Qualified {first_seen} · currently active'
+        change = "Currently active"
     else:
-        change = f'+{fresh} new check{"s" if fresh != 1 else ""}' if fresh else "Freshly qualified"
-        if isinstance(prior_checks, int):
-            change = f'{prior_checks} → {checks} checks · {change}'
-    sector = esc(str(row.get("sector") or "").replace("Butterfly List / ", ""))
+        change = f"{fresh} new this scan" if fresh else "Newly qualified"
+        if isinstance(prior, int) and prior != checks:
+            change += f" · previously {prior} checks"
+    sector = str(row.get("sector") or "").split(" / ")[-1]
     signals = row.get("leading_signals") if isinstance(row.get("leading_signals"), list) else []
-    active_evidence = row.get("active_evidence") if isinstance(row.get("active_evidence"), list) else signals
+    if row.get("most_recent_qualified"):
+        signals = []
+    evidence = row.get("active_evidence") if isinstance(row.get("active_evidence"), list) else []
     price = row.get("last_price")
-    price_markup = f'<span class="lead-price">${float(price):,.2f}</span>' if isinstance(price, (int, float)) and price > 0 else ''
-    ma_context = ma_200_tag(row.get("ma_200"))
-    details = "".join(
-        f'<li><b>{esc(label)}</b></li>'
-        for label in active_evidence
-    ) or "<li>Current active evidence was not retained for this scan.</li>"
+    price_markup = f'<span class="lead-price">${float(price):,.2f}</span>' if isinstance(price, (int, float)) and price > 0 else ""
+    facts = "".join(f"<dt>{esc(check)}</dt><dd>{esc(frames)}</dd>" for check, frames in grouped_evidence(evidence))
+    facts += f"<dt>First seen</dt><dd>{esc(first_seen)}</dd>"
+    if sector:
+        facts += f"<dt>Sector</dt><dd>{esc(sector)}</dd>"
     return f'''<article class="lead-card">
-      <div class="lead-head"><div><h2>{name}</h2><span class="ticker">{symbol}</span>{ma_context}</div><div class="checks"><b>{checks}</b><span>checks</span>{price_markup}</div></div>
-      <div class="lead-meta"><span class="status {status.lower().replace(' ', '-')}">{esc(status)}</span><span>{esc(change)}</span></div>
-      <div class="tags">{evidence_tags(signals)}</div>
-      <details><summary>Evidence &amp; history</summary><div class="detail-grid"><div><small>First seen</small><b>{first_seen}</b></div><div><small>Sector</small><b>{sector}</b></div></div><ul>{details}</ul></details>
-    </article>'''
+<div class="lead-head" id="{esc(symbol)}"><div><h2>{esc(display_name(row.get("display_name")))}</h2><span class="ticker">{esc(symbol)}</span> {ma_200_tag(row.get("ma_200"))}</div><div class="checks"><b>{checks}</b><span>checks</span>{price_markup}</div></div>
+<div class="lead-meta"><span class="status {status.lower().replace(" ", "-")}">{esc(status)}</span><span>{esc(change)}</span></div>
+<div class="tags">{evidence_tags(signals)}</div>
+<details><summary>Evidence and history</summary><dl class="facts">{facts}</dl><a class="back" href="https://finance.yahoo.com/quote/{quote(symbol)}" target="_blank" rel="noopener">Open quote and chart ↗</a></details>
+</article>'''
 
 
 def render_signal_leads(state: Dict[str, Any], output: Path = DEFAULT_OUTPUT) -> Path:
@@ -202,39 +218,26 @@ def render_signal_leads(state: Dict[str, Any], output: Path = DEFAULT_OUTPUT) ->
         summary = {}
     raw_rows = summary.get("top_six") if isinstance(summary.get("top_six"), list) else []
     rows = [
-        {
-            **row,
-            "last_price": latest_active_price(state, row.get("symbol")),
-            "ma_200": daily_200d_context(state, row.get("symbol")),
-        }
+        {**row, "last_price": latest_active_price(state, row.get("symbol")),
+         "ma_200": daily_200d_context(state, row.get("symbol"))}
         for row in raw_rows if isinstance(row, dict)
     ]
-    run_utc = esc(summary.get("run_utc") or "No completed scan")
-    scanned = int(summary.get("scanned_symbols") or 0)
-    fresh_technical = sum(bool(row.get("fresh_technical_lead")) for row in rows if isinstance(row, dict))
-    upgraded = sum(not bool(row.get("fresh_technical_lead")) and not bool(row.get("fresh_primary_lead")) for row in rows if isinstance(row, dict))
-    body = "".join(lead_card(row) for row in rows if isinstance(row, dict))
-    if not body:
-        raw_passes = int(summary.get("fresh_raw_passes") or 0)
-        raw_confluence = summary.get("confluence_distribution")
-        confluence: Dict[str, Any] = raw_confluence if isinstance(raw_confluence, dict) else {}
-        three_plus = int(confluence.get("3+") or 0)
-        recent_rows = recent_active_leads(state)
-        recent_cards = "".join(lead_card(row) for row in recent_rows)
-        recent_intro = (
-            '<p class="empty"><b>No newly qualified or materially upgraded leads in this scan.</b> '
-            f'The monitor still observed {raw_passes} fresh check passes and {three_plus} symbols with three or more active checks. '
-            'The active, most recently qualified leads below are retained for context and are not new signals in this scan.</p>'
-        )
-        body = recent_intro + (
-            f'<div class="recent-section"><h2>Most recently qualified active leads</h2>'
-            f'<p class="recent-note">Active qualifying evidence retained for context — not new signals in this scan.</p>'
-            f'<div class="recent-grid">{recent_cards}</div></div>'
-            if recent_cards else ''
-        )
-    document = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1f33"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>Butterfly Signal Leads — {run_utc}</title><link rel="icon" href="../favicon.ico" sizes="any"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
-:root{{--canvas:#eef2f6;--paper:#fff;--ink:#0b1f33;--muted:#627386;--line:#dce5ec;--teal:#087368;--teal-soft:#e8f5f2;--copper:#a9632d;--copper-soft:#fff4ea}}*{{box-sizing:border-box}}body{{margin:0;background:radial-gradient(900px 450px at 8% -8%,#dcebe9,transparent 68%),var(--canvas);color:var(--ink);font:15px/1.48 Manrope,system-ui,sans-serif}}.page{{max-width:1120px;margin:auto;padding:calc(56px + env(safe-area-inset-top)) 22px 56px}}.back{{display:inline-flex;align-items:center;min-height:44px;margin-bottom:24px;padding:0 4px;color:var(--teal);font-size:.8rem;font-weight:800;text-decoration:none}}.eyebrow{{margin:0;color:var(--copper);font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}}h1{{margin:4px 0 7px;font-size:clamp(2rem,5vw,3.35rem);letter-spacing:-.055em;line-height:1}}.lede{{max-width:680px;margin:0;color:var(--muted)}}.snapshot{{display:inline-block;margin-top:14px;padding:6px 9px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font-size:.72rem;font-weight:700}}.overview{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:26px 0 16px}}.stat{{padding:14px;border:1px solid var(--line);border-radius:11px;background:#fff}}.stat span{{display:block;color:var(--muted);font-size:.67rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}}.stat b{{display:block;margin-top:3px;font-size:1.45rem}}.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}}.lead-card{{padding:16px;border:1px solid var(--line);border-radius:13px;background:var(--paper);box-shadow:0 8px 20px #15304a0b}}.lead-head{{display:flex;justify-content:space-between;gap:12px;align-items:start}}h2{{margin:0;font-size:1.04rem;letter-spacing:-.025em}}.ticker{{display:inline-block;margin-top:3px;color:var(--muted);font-size:.72rem;font-weight:800;letter-spacing:.05em}}.checks{{min-width:58px;text-align:right}}.checks b{{display:block;color:var(--teal);font-size:1.38rem;line-height:1}}.checks span{{color:var(--muted);font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}}.checks .lead-price{{display:block;margin-top:6px;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:0;text-transform:none}}.lead-meta{{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:12px 0 9px;color:var(--muted);font-size:.72rem;font-weight:700}}.status{{padding:3px 7px;border-radius:999px;background:var(--teal-soft);color:var(--teal);font-size:.65rem;font-weight:800}}.status.upgraded{{background:var(--copper-soft);color:var(--copper)}}.tags{{display:flex;flex-wrap:wrap;gap:5px}}.tag{{padding:3px 6px;border:1px solid #cfe9e1;border-radius:6px;background:#f5fbfa;color:#236a62;font-size:.66rem;font-weight:700}}details{{margin-top:12px;border-top:1px solid var(--line);padding-top:9px}}summary{{cursor:pointer;color:var(--teal);font-size:.72rem;font-weight:800}}.detail-grid{{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}}small{{display:block;color:var(--muted);font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}}.detail-grid b{{display:block;margin-top:2px;font-size:.72rem}}ul{{margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:.72rem}}.empty{{grid-column:1/-1;margin:0;padding:22px;border:1px dashed var(--line);border-radius:12px;background:#fff;color:var(--muted)}}.recent-section{{grid-column:1/-1;margin-top:8px}}.recent-section h2{{font-size:1.18rem}}.recent-note{{margin:4px 0 12px;color:var(--muted);font-size:.76rem}}.recent-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}}footer{{margin-top:26px;color:var(--muted);font-size:.68rem}}@media(max-width:640px){{.page{{padding:calc(40px + env(safe-area-inset-top)) 14px 36px}}.overview{{grid-template-columns:1fr 1fr}}.stat:first-child{{grid-column:1/-1}}.lead-card{{padding:14px}}}}
-.ma-200-tag{{display:inline-flex;align-items:center;margin-left:6px;padding:1px 5px;border:1px solid;border-radius:999px;font-size:.60rem;font-weight:800;letter-spacing:.015em;line-height:1.35;vertical-align:middle;white-space:nowrap}}.ma-200-progress{{display:inline-block;margin-left:3px;font-size:.64rem;line-height:1}}.ma-200-progress-up{{color:#087368}}.ma-200-progress-down{{color:#a34155}}.ma-above{{color:#086357;border-color:#bfe1d8;background:#e8f5f2}}.ma-toward{{color:#875b0a;border-color:#e5bf76;background:#fff7df}}.ma-below{{color:#755061;border-color:#e8c8d0;background:#fff4f6}}</style></head><body><main class="page"><a class="back" href="../">← RSI Treasure Hunt</a><header><p class="eyebrow">Butterfly research</p><h1>Signal Leads</h1><p class="lede">Newly observed or materially upgraded multi-check technical evidence. These research signals are not investment recommendations.</p><span class="snapshot">Latest validated scan · {run_utc}</span></header><section class="overview"><div class="stat"><span>New / upgraded leads</span><b>{len(rows)}</b></div><div class="stat"><span>Fresh technical</span><b>{fresh_technical}</b></div><div class="stat"><span>Upgraded</span><b>{upgraded}</b></div></section><section class="grid" aria-label="Signal leads">{body}</section><footer>Evidence reflects the stated scan only. Signal persistence and outcome are not implied. · Version 1.0.0</footer></main><script defer src="/_vercel/insights/script.js"></script></body></html>'''
+    run_utc = str(summary.get("run_utc") or "No completed scan")
+    fresh_technical = sum(bool(row.get("fresh_technical_lead")) for row in rows)
+    upgraded = sum(not row.get("fresh_technical_lead") and not row.get("fresh_primary_lead") for row in rows)
+    cards = "".join(lead_card(row) for row in rows)
+    if not cards:
+        recent = "".join(lead_card(row) for row in recent_active_leads(state))
+        cards = '<p class="section-note">No new or upgraded leads in this scan.' + (
+            " Most recent active leads:</p>" + recent if recent else "</p>")
+    body = (
+        f'<div class="stats card"><div><span class="label">Leads</span><b>{len(rows)}</b></div>'
+        f'<div><span class="label">Fresh technical</span><b>{fresh_technical}</b></div>'
+        f'<div><span class="label">Upgraded</span><b>{upgraded}</b></div></div>'
+        f'<section class="grid" aria-label="Signal leads">{cards}</section>'
+    )
+    document = shell(page="leads", title=f"Butterfly Signal Leads: {esc(run_utc)}", heading="Signal Leads", body=body,
+                     root="../", stamp=f'Scan <time datetime="{esc(run_utc)}">{esc(day_time(run_utc))}</time>')
     output.parent.mkdir(parents=True, exist_ok=True)
     tmp = output.with_suffix(".html.tmp")
     tmp.write_text(document, encoding="utf-8")

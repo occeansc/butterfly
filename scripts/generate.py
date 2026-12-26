@@ -331,7 +331,7 @@ def snapshot_symbol(
 
 
 def esc(value: Any) -> str:
-    return html.escape(str(value if value is not None else '—'))
+    return html.escape(str(value if value is not None else 'n/a'))
 
 
 

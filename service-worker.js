@@ -1,7 +1,9 @@
-const CACHE='butterfly-1.0.0-202612260438';
-const CORE=['./','./offline.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./leadership/','./leads/'];
+const CACHE='butterfly-1.1.0-202612260454';
+const CORE=['./','./offline.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./leadership/','./leads/',
+  './assets/app.css?v=1.1.0','./assets/app.js?v=1.1.0','./assets/leadership.js?v=1.1.0','./assets/fonts/inter.woff2','./assets/fonts/source-serif.woff2',
+  './leadership/weekly.json','./leadership/monthly.json','./leadership/manifest.json','./leadership/weekly-report.html','./leadership/monthly-report.html'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(CORE.map(u=>c.add(u)))).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('butterfly-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
   e.respondWith(fetch(e.request).then(r=>{
