@@ -1,0 +1,110 @@
+{
+  "rsi": {
+    "period": 14,
+    "target": 30.0,
+    "near_above_points": 3.0,
+    "slightly_below_points": 4.0,
+    "policy": "Research candidates have RSI from target-minus-slightly_below_points through target-plus-near_above_points. This is a bounded proximity screen, not an oversold buy signal."
+  },
+  "period_timeframes": {
+    "daily": {
+      "id": "1d",
+      "label": "Daily",
+      "interval": "1d",
+      "range": "2y",
+      "min_bars": 40,
+      "activation": {
+        "kind": "every_trading_day"
+      }
+    },
+    "1h": {
+      "id": "1h",
+      "label": "1-Hour",
+      "interval": "1h",
+      "range": "3mo",
+      "min_bars": 80,
+      "activation": {
+        "kind": "every_trading_day"
+      },
+      "research_role": "intraday"
+    },
+    "4h": {
+      "id": "4h",
+      "label": "4-Hour",
+      "source_interval": "1h",
+      "source_range": "3mo",
+      "resample_hours": 4,
+      "source_min_bars": 320,
+      "range": "3mo",
+      "min_bars": 60,
+      "activation": {
+        "kind": "every_trading_day"
+      },
+      "research_role": "intraday"
+    },
+    "weekly": {
+      "id": "1w",
+      "label": "Weekly",
+      "derive_from_daily": true,
+      "min_bars": 40,
+      "activation": {
+        "kind": "every_trading_day"
+      },
+      "status": "Updated through today\u2019s close \u00b7 finalises Friday"
+    },
+    "monthly": {
+      "id": "1m",
+      "label": "Monthly",
+      "derive_from_daily": true,
+      "min_bars": 20,
+      "activation": {
+        "kind": "every_trading_day"
+      },
+      "status": "Updated through today\u2019s close \u00b7 finalises at month-end"
+    },
+    "quarterly": {
+      "id": "1q",
+      "label": "Quarterly",
+      "source_interval": "1mo",
+      "aggregate_calendar_months": 3,
+      "range": "20y",
+      "min_bars": 16,
+      "activation": {
+        "kind": "last_trading_day_of_month",
+        "months": [
+          3,
+          6,
+          9,
+          12
+        ]
+      }
+    },
+    "yearly": {
+      "id": "1y",
+      "label": "Yearly",
+      "source_interval": "1mo",
+      "aggregate_calendar_months": 12,
+      "range": "20y",
+      "min_bars": 16,
+      "activation": {
+        "kind": "last_trading_day_of_month",
+        "months": [
+          12
+        ]
+      }
+    }
+  },
+  "exclude_real_estate": true,
+  "market_pulse": {
+    "enabled": true,
+    "symbol": "^GSPC",
+    "label": "S&P 500",
+    "range": "2y",
+    "min_bars": 201,
+    "purpose": "Broad US equity regime context for BTH research; not a recommendation or validation of individual candidates."
+  },
+  "max_workers": 32,
+  "batch_size": 96,
+  "batch_cooldown_seconds": 0.35,
+  "request_timeout_seconds": 10.0
+}

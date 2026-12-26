@@ -1,0 +1,1215 @@
+{
+  "period": "monthly",
+  "available": true,
+  "archive_file": "monthly-report.html",
+  "summary": {
+    "leadership_names": "120",
+    "leadership_note": "of 556 eligible non-REIT tickers",
+    "observed_scans": "60",
+    "coverage": "2026-11-02 to 2026-11-30 (20 observation dates).",
+    "eligible_observations": "6,382",
+    "top_leader": "VRNS"
+  },
+  "rows": [
+    {
+      "rank": "1",
+      "symbol": "VRNS",
+      "name": "Varonis Systems",
+      "sector": "Butterfly List / Cybersecurity",
+      "appearances": "47",
+      "checks": "3.5 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "2",
+      "symbol": "PAYO",
+      "name": "Payoneer",
+      "sector": "Butterfly List / Fintech & Insurtech",
+      "appearances": "47",
+      "checks": "4.3 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "3",
+      "symbol": "BRZE",
+      "name": "Braze",
+      "sector": "Butterfly List / AI & Machine Learning",
+      "appearances": "42",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "4",
+      "symbol": "RTX",
+      "name": "RTX",
+      "sector": "Butterfly List / Advanced Air Mobility",
+      "appearances": "38",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "5",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "36",
+      "checks": "3.5 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "6",
+      "symbol": "NATL",
+      "name": "NCR ATLEOS CORP",
+      "sector": "Miscellaneous",
+      "appearances": "34",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "13"
+    },
+    {
+      "rank": "7",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "sector": "Butterfly List / AI & Machine Learning",
+      "appearances": "35",
+      "checks": "3.6 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "8",
+      "symbol": "GSAT",
+      "name": "Globalstar",
+      "sector": "Butterfly List / Space & Satellites",
+      "appearances": "32",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "9",
+      "symbol": "SCHW",
+      "name": "Charles Schwab",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "33",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "10"
+    },
+    {
+      "rank": "10",
+      "symbol": "VZ",
+      "name": "Verizon",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "31",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "11",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "sector": "Butterfly List / AI & Machine Learning",
+      "appearances": "30",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "12",
+      "symbol": "BA",
+      "name": "Boeing",
+      "sector": "Butterfly List / Advanced Air Mobility",
+      "appearances": "30",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "13",
+      "symbol": "UNH",
+      "name": "UNITEDHEALTH GROUP INC",
+      "sector": "Health Care",
+      "appearances": "29",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "14",
+      "symbol": "NOC",
+      "name": "Northrop Grumman",
+      "sector": "Butterfly List / Defense & Aerospace",
+      "appearances": "29",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "15",
+      "symbol": "SO",
+      "name": "SOUTHERN",
+      "sector": "Utilities",
+      "appearances": "28",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "16",
+      "symbol": "RXO",
+      "name": "RXO",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "29",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "10"
+    },
+    {
+      "rank": "17",
+      "symbol": "V",
+      "name": "Visa",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "29",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "18",
+      "symbol": "AEP",
+      "name": "AMERICAN ELECTRIC POWER INC",
+      "sector": "Utilities",
+      "appearances": "29",
+      "checks": "3.8 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "16"
+    },
+    {
+      "rank": "19",
+      "symbol": "T",
+      "name": "AT&T",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "27",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "20",
+      "symbol": "MSI",
+      "name": "MOTOROLA SOLUTIONS INC",
+      "sector": "Technology",
+      "appearances": "26",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "21",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "27",
+      "checks": "3.9 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "22",
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "26",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "23",
+      "symbol": "MA",
+      "name": "Mastercard",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "26",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "24",
+      "symbol": "MET",
+      "name": "MetLife",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "25",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "25",
+      "symbol": "LYV",
+      "name": "Live Nation Entertainment",
+      "sector": "Butterfly List / Gaming, Betting & Live Entertainment",
+      "appearances": "26",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "26",
+      "symbol": "USB",
+      "name": "US BANCORP",
+      "sector": "Finance",
+      "appearances": "27",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "27",
+      "symbol": "DUK",
+      "name": "DUKE ENERGY CORP",
+      "sector": "Utilities",
+      "appearances": "23",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "28",
+      "symbol": "WMT",
+      "name": "Walmart",
+      "sector": "Butterfly List / Consumer & E-commerce",
+      "appearances": "25",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h Vol 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "29",
+      "symbol": "ABBV",
+      "name": "AbbVie",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "24",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "30",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "24",
+      "checks": "3.6 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "13"
+    },
+    {
+      "rank": "31",
+      "symbol": "XOM",
+      "name": "ExxonMobil",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "24",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "32",
+      "symbol": "BNY",
+      "name": "BANK OF NEW YORK MELLON CORP",
+      "sector": "Finance",
+      "appearances": "27",
+      "checks": "3.5 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "33",
+      "symbol": "JBS",
+      "name": "JBS N V NV CLASS A",
+      "sector": "Consumer Staples",
+      "appearances": "24",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "34",
+      "symbol": "SYY",
+      "name": "SYSCO CORP",
+      "sector": "Consumer Discretionary",
+      "appearances": "23",
+      "checks": "3.9 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "35",
+      "symbol": "KO",
+      "name": "COCA-COLA",
+      "sector": "Consumer Staples",
+      "appearances": "22",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "36",
+      "symbol": "EXC",
+      "name": "Exelon",
+      "sector": "Butterfly List / Nuclear & Uranium",
+      "appearances": "22",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "37",
+      "symbol": "PNC",
+      "name": "PNC Financial",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "24",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "38",
+      "symbol": "BIIB",
+      "name": "Biogen Inc.",
+      "sector": "Biotech & Genomics",
+      "appearances": "22",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "57"
+    },
+    {
+      "rank": "39",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "sector": "Butterfly List / Consumer & E-commerce",
+      "appearances": "25",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "40",
+      "symbol": "ETR",
+      "name": "Entergy",
+      "sector": "Butterfly List / Nuclear & Uranium",
+      "appearances": "23",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "41",
+      "symbol": "ALLY",
+      "name": "Ally Financial",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "21",
+      "checks": "3.6 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "42",
+      "symbol": "PRU",
+      "name": "Prudential Financial",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "22",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "43",
+      "symbol": "COST",
+      "name": "Costco",
+      "sector": "Butterfly List / Consumer & E-commerce",
+      "appearances": "21",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h Vol 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "44",
+      "symbol": "ENB",
+      "name": "Enbridge",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "21",
+      "checks": "3.6 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "45",
+      "symbol": "GOOGL",
+      "name": "ALPHABET INC CLASS A",
+      "sector": "Technology",
+      "appearances": "21",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "46",
+      "symbol": "APD",
+      "name": "Air Products and Chemicals",
+      "sector": "Butterfly List / Industrials & Materials",
+      "appearances": "23",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "47",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "sector": "Butterfly List / AI & Machine Learning",
+      "appearances": "21",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "48",
+      "symbol": "DHR",
+      "name": "Danaher",
+      "sector": "Butterfly List / Healthcare Tools & Diagnostics",
+      "appearances": "23",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "13"
+    },
+    {
+      "rank": "49",
+      "symbol": "TDY",
+      "name": "Teledyne",
+      "sector": "Butterfly List / Defense & Aerospace",
+      "appearances": "24",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "50",
+      "symbol": "MRK",
+      "name": "Merck",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "26",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "51",
+      "symbol": "JBHT",
+      "name": "J.B. Hunt",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "20",
+      "checks": "3.5 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "10"
+    },
+    {
+      "rank": "52",
+      "symbol": "RF",
+      "name": "Regions Financial",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "22",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "53",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "sector": "Butterfly List / EV, Battery & Autonomy",
+      "appearances": "23",
+      "checks": "3.6 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "14"
+    },
+    {
+      "rank": "54",
+      "symbol": "MAR",
+      "name": "Marriott International",
+      "sector": "Butterfly List / Travel & Hospitality",
+      "appearances": "20",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "55",
+      "symbol": "WFC",
+      "name": "Wells Fargo",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "21",
+      "checks": "3.6 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "56",
+      "symbol": "INCY",
+      "name": "Incyte Corp.",
+      "sector": "Biotech & Genomics",
+      "appearances": "26",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "16"
+    },
+    {
+      "rank": "57",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "20",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "58",
+      "symbol": "MCD",
+      "name": "McDonald's",
+      "sector": "Butterfly List / Consumer & E-commerce",
+      "appearances": "19",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "59",
+      "symbol": "WEX",
+      "name": "WEX",
+      "sector": "Butterfly List / Fintech & Insurtech",
+      "appearances": "23",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "12"
+    },
+    {
+      "rank": "60",
+      "symbol": "CFG",
+      "name": "Citizens Financial",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "20",
+      "checks": "3.5 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "61",
+      "symbol": "MO",
+      "name": "ALTRIA GROUP INC",
+      "sector": "Health Care",
+      "appearances": "20",
+      "checks": "3.4 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "62",
+      "symbol": "LPX",
+      "name": "LOUISIANA PACIFIC CORP",
+      "sector": "Basic Materials",
+      "appearances": "20",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "63",
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Butterfly List / Healthcare Tools & Diagnostics",
+      "appearances": "19",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "16"
+    },
+    {
+      "rank": "64",
+      "symbol": "BOX",
+      "name": "Box",
+      "sector": "Butterfly List / Software & Cloud",
+      "appearances": "19",
+      "checks": "3.2 / 5",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "65",
+      "symbol": "GOOG",
+      "name": "Alphabet",
+      "sector": "Butterfly List / AI & Machine Learning",
+      "appearances": "19",
+      "checks": "3.2 / 5",
+      "evidence": "9EMA 1h",
+      "best_rank": "4"
+    },
+    {
+      "rank": "66",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "22",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "67",
+      "symbol": "KDP",
+      "name": "KEURIG DR PEPPER INC",
+      "sector": "Consumer Staples",
+      "appearances": "20",
+      "checks": "3.2 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "68",
+      "symbol": "C",
+      "name": "Citigroup",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "19",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "69",
+      "symbol": "IHG",
+      "name": "IHG Hotels & Resorts",
+      "sector": "Butterfly List / Travel & Hospitality",
+      "appearances": "19",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "70",
+      "symbol": "NEE",
+      "name": "NextEra Energy",
+      "sector": "Butterfly List / Clean Energy & Solar",
+      "appearances": "18",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "22"
+    },
+    {
+      "rank": "71",
+      "symbol": "AXP",
+      "name": "American Express",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "20",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "72",
+      "symbol": "PFGC",
+      "name": "PERFORMANCE FOOD GROUP",
+      "sector": "Consumer Discretionary",
+      "appearances": "18",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "73",
+      "symbol": "ROKU",
+      "name": "Roku",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "15",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "74",
+      "symbol": "WAY",
+      "name": "Waystar",
+      "sector": "Butterfly List / Digital Health & Telehealth",
+      "appearances": "19",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "10"
+    },
+    {
+      "rank": "75",
+      "symbol": "MDLZ",
+      "name": "MONDELEZ INTERNATIONAL INC CLASS A",
+      "sector": "Consumer Staples",
+      "appearances": "17",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "38"
+    },
+    {
+      "rank": "76",
+      "symbol": "SBUX",
+      "name": "Starbucks",
+      "sector": "Butterfly List / Consumer & E-commerce",
+      "appearances": "18",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "77",
+      "symbol": "TRV",
+      "name": "Travelers",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "18",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "78",
+      "symbol": "KNX",
+      "name": "Knight-Swift Transportation",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "20",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "11"
+    },
+    {
+      "rank": "79",
+      "symbol": "UNP",
+      "name": "UNION PACIFIC CORP",
+      "sector": "Industrials",
+      "appearances": "19",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "38"
+    },
+    {
+      "rank": "80",
+      "symbol": "A",
+      "name": "Agilent Technologies",
+      "sector": "Butterfly List / Healthcare Tools & Diagnostics",
+      "appearances": "18",
+      "checks": "3.6 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "19"
+    },
+    {
+      "rank": "81",
+      "symbol": "CF",
+      "name": "CF Industries",
+      "sector": "Butterfly List / Industrials & Materials",
+      "appearances": "20",
+      "checks": "3.9 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "82",
+      "symbol": "HEI",
+      "name": "HEICO",
+      "sector": "Butterfly List / Defense & Aerospace",
+      "appearances": "18",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "83",
+      "symbol": "BDX",
+      "name": "Becton Dickinson",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "18",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "84",
+      "symbol": "HON",
+      "name": "Honeywell",
+      "sector": "Butterfly List / Advanced Air Mobility",
+      "appearances": "20",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "85",
+      "symbol": "DXCM",
+      "name": "Dexcom",
+      "sector": "Butterfly List / Healthcare Tools & Diagnostics",
+      "appearances": "18",
+      "checks": "3.9 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "7"
+    },
+    {
+      "rank": "86",
+      "symbol": "AME",
+      "name": "AMETEK",
+      "sector": "Butterfly List / Robotics & Automation",
+      "appearances": "19",
+      "checks": "3.9 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "11"
+    },
+    {
+      "rank": "87",
+      "symbol": "DIS",
+      "name": "Walt Disney",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "17",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "88",
+      "symbol": "TRGP",
+      "name": "Targa Resources",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "20",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "89",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "18",
+      "checks": "3.6 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "90",
+      "symbol": "MAS",
+      "name": "Masco",
+      "sector": "Butterfly List / Homebuilders & Housing",
+      "appearances": "17",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "22"
+    },
+    {
+      "rank": "91",
+      "symbol": "VRTX",
+      "name": "Vertex Pharmaceuticals",
+      "sector": "Butterfly List / Biotech & Genomics",
+      "appearances": "17",
+      "checks": "4.0 / 5",
+      "evidence": "9EMA 1h Vol 30m EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "92",
+      "symbol": "KEY",
+      "name": "KeyCorp",
+      "sector": "Butterfly List / Traditional Finance",
+      "appearances": "19",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "93",
+      "symbol": "WKC",
+      "name": "WORLD KINECT CORP",
+      "sector": "Energy",
+      "appearances": "20",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "33"
+    },
+    {
+      "rank": "94",
+      "symbol": "BMY",
+      "name": "Bristol Myers Squibb",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "22",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "95",
+      "symbol": "MTCH",
+      "name": "Match Group",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "18",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "96",
+      "symbol": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "19",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "97",
+      "symbol": "KMI",
+      "name": "Kinder Morgan",
+      "sector": "Butterfly List / Oil & Gas / Energy",
+      "appearances": "17",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "98",
+      "symbol": "HCA",
+      "name": "HCA HEALTHCARE INC",
+      "sector": "Health Care",
+      "appearances": "17",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "99",
+      "symbol": "EXPD",
+      "name": "Expeditors International",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "18",
+      "checks": "3.9 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "100",
+      "symbol": "WH",
+      "name": "Wyndham Hotels",
+      "sector": "Butterfly List / Travel & Hospitality",
+      "appearances": "17",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "101",
+      "symbol": "PG",
+      "name": "PROCTER & GAMBLE",
+      "sector": "Consumer Discretionary",
+      "appearances": "17",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "30"
+    },
+    {
+      "rank": "102",
+      "symbol": "CI",
+      "name": "CIGNA",
+      "sector": "Health Care",
+      "appearances": "17",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "103",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Butterfly List / Cybersecurity",
+      "appearances": "18",
+      "checks": "3.1 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "5"
+    },
+    {
+      "rank": "104",
+      "symbol": "MGM",
+      "name": "MGM Resorts",
+      "sector": "Butterfly List / Gaming, Betting & Live Entertainment",
+      "appearances": "16",
+      "checks": "3.4 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "44"
+    },
+    {
+      "rank": "105",
+      "symbol": "IOT",
+      "name": "Samsara",
+      "sector": "Butterfly List / Robotics & Automation",
+      "appearances": "17",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "106",
+      "symbol": "DD",
+      "name": "DuPont",
+      "sector": "Butterfly List / Industrials & Materials",
+      "appearances": "16",
+      "checks": "3.3 / 4",
+      "evidence": "9EMA 1h Vol 30m",
+      "best_rank": "29"
+    },
+    {
+      "rank": "107",
+      "symbol": "OSK",
+      "name": "Oshkosh",
+      "sector": "Butterfly List / Defense & Aerospace",
+      "appearances": "19",
+      "checks": "3.7 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "108",
+      "symbol": "PM",
+      "name": "PHILIP MORRIS INTERNATIONAL INC",
+      "sector": "Health Care",
+      "appearances": "16",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "1"
+    },
+    {
+      "rank": "109",
+      "symbol": "AZN",
+      "name": "AstraZeneca",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "17",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "4"
+    },
+    {
+      "rank": "110",
+      "symbol": "WMG",
+      "name": "Warner Music Group",
+      "sector": "Butterfly List / Media, Telecom & Entertainment",
+      "appearances": "16",
+      "checks": "3.3 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "111",
+      "symbol": "PFE",
+      "name": "Pfizer",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "16",
+      "checks": "3.6 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "112",
+      "symbol": "LVS",
+      "name": "Las Vegas Sands",
+      "sector": "Butterfly List / Gaming, Betting & Live Entertainment",
+      "appearances": "16",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "9"
+    },
+    {
+      "rank": "113",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "sector": "Butterfly List / Software & Cloud",
+      "appearances": "16",
+      "checks": "3.6 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "3"
+    },
+    {
+      "rank": "114",
+      "symbol": "PCG",
+      "name": "PG&E CORP",
+      "sector": "Utilities",
+      "appearances": "16",
+      "checks": "3.3 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "14"
+    },
+    {
+      "rank": "115",
+      "symbol": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "17",
+      "checks": "3.2 / 4",
+      "evidence": "9EMA 1h",
+      "best_rank": "16"
+    },
+    {
+      "rank": "116",
+      "symbol": "NUE",
+      "name": "Nucor",
+      "sector": "Butterfly List / Industrials & Materials",
+      "appearances": "19",
+      "checks": "3.6 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "117",
+      "symbol": "XPO",
+      "name": "XPO",
+      "sector": "Butterfly List / Mobility & Logistics",
+      "appearances": "17",
+      "checks": "3.7 / 5",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "12"
+    },
+    {
+      "rank": "118",
+      "symbol": "AMGN",
+      "name": "Amgen",
+      "sector": "Butterfly List / Pharma & MedTech",
+      "appearances": "18",
+      "checks": "3.1 / 4",
+      "evidence": "9EMA 1h",
+      "best_rank": "7"
+    },
+    {
+      "rank": "119",
+      "symbol": "MGA",
+      "name": "Magna International",
+      "sector": "EV, Battery & Autonomy",
+      "appearances": "16",
+      "checks": "4.1 / 6",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "15"
+    },
+    {
+      "rank": "120",
+      "symbol": "MSCI",
+      "name": "MSCI Inc",
+      "sector": "Software & Cloud",
+      "appearances": "16",
+      "checks": "3.1 / 4",
+      "evidence": "9EMA 1h EMA cmp 30m Vol 30m",
+      "best_rank": "14"
+    }
+  ]
+}
