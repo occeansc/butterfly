@@ -1,4 +1,4 @@
-const CACHE='butterfly-1.1.2-202612291631';
+const CACHE='butterfly-1.1.2-202612292111';
 const CORE=['./','./offline.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./leadership/','./leads/',
   './assets/app.css?v=1.1.2','./assets/app.js?v=1.1.2','./assets/leadership.js?v=1.1.2','./assets/fonts/inter.woff2','./assets/fonts/source-serif.woff2',
   './leadership/weekly.json','./leadership/monthly.json','./leadership/manifest.json','./leadership/weekly-report.html','./leadership/monthly-report.html'];
