@@ -4,10 +4,10 @@
   "archive_file": "weekly-report.html",
   "summary": {
     "leadership_names": "30",
-    "leadership_note": "of 118 eligible non-REIT tickers",
-    "observed_scans": "12",
-    "coverage": "2026-12-21 to 2026-12-24 (4 observation dates).",
-    "eligible_observations": "355",
+    "leadership_note": "of 420 eligible non-REIT tickers",
+    "observed_scans": "5",
+    "coverage": "2026-12-28 to 2026-12-31 (4 observation dates).",
+    "eligible_observations": "972",
     "top_leader": "MRK"
   },
   "rows": [
@@ -16,300 +16,300 @@
       "symbol": "MRK",
       "name": "Merck",
       "sector": "Pharma & MedTech",
-      "appearances": "12",
-      "checks": "3.6 / 5",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "1"
+      "appearances": "5",
+      "checks": "5.0 / 7",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "12"
     },
     {
       "rank": "2",
-      "symbol": "WMT",
-      "name": "Walmart",
-      "sector": "Consumer & E-commerce",
-      "appearances": "12",
-      "checks": "4.1 / 5",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "sector": "Power & Data Centers",
+      "appearances": "5",
+      "checks": "4.8 / 6",
       "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "1"
+      "best_rank": "10"
     },
     {
       "rank": "3",
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "sector": "Pharma & MedTech",
-      "appearances": "12",
-      "checks": "3.3 / 5",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "3"
+      "appearances": "5",
+      "checks": "4.8 / 7",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "13"
     },
     {
       "rank": "4",
-      "symbol": "UNH",
-      "name": "UNITEDHEALTH GROUP INC",
-      "sector": "Health Care",
-      "appearances": "12",
-      "checks": "3.4 / 4",
+      "symbol": "WMT",
+      "name": "Walmart",
+      "sector": "Consumer & E-commerce",
+      "appearances": "5",
+      "checks": "5.2 / 7",
       "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
       "best_rank": "1"
     },
     {
       "rank": "5",
-      "symbol": "COST",
-      "name": "Costco",
-      "sector": "Consumer & E-commerce",
-      "appearances": "12",
-      "checks": "3.8 / 6",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "1"
+      "symbol": "UNP",
+      "name": "UNION PACIFIC CORP",
+      "sector": "Industrials",
+      "appearances": "5",
+      "checks": "4.4 / 8",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "47"
     },
     {
       "rank": "6",
-      "symbol": "HD",
-      "name": "Home Depot",
+      "symbol": "COST",
+      "name": "Costco",
       "sector": "Consumer & E-commerce",
-      "appearances": "10",
-      "checks": "3.3 / 5",
+      "appearances": "5",
+      "checks": "5.0 / 6",
       "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "1"
+      "best_rank": "2"
     },
     {
       "rank": "7",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "sector": "AI & Machine Learning",
-      "appearances": "10",
-      "checks": "3.8 / 5",
-      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
-      "best_rank": "1"
-    },
-    {
-      "rank": "8",
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "sector": "Semiconductors",
-      "appearances": "9",
-      "checks": "3.4 / 5",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "3"
-    },
-    {
-      "rank": "9",
       "symbol": "ABBV",
       "name": "AbbVie",
       "sector": "Pharma & MedTech",
-      "appearances": "9",
-      "checks": "3.9 / 5",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "1"
+      "appearances": "5",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "14"
+    },
+    {
+      "rank": "8",
+      "symbol": "GOOGL",
+      "name": "ALPHABET INC CLASS A",
+      "sector": "Technology",
+      "appearances": "5",
+      "checks": "4.2 / 6",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "31"
+    },
+    {
+      "rank": "9",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "sector": "AI & Machine Learning",
+      "appearances": "5",
+      "checks": "4.2 / 5",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "3"
     },
     {
       "rank": "10",
-      "symbol": "GOOG",
-      "name": "Alphabet",
+      "symbol": "AAPL",
+      "name": "Apple",
       "sector": "AI & Machine Learning",
-      "appearances": "8",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "2"
+      "appearances": "5",
+      "checks": "5.4 / 6",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
+      "best_rank": "1"
     },
     {
       "rank": "11",
       "symbol": "LLY",
       "name": "Eli Lilly",
       "sector": "Pharma & MedTech",
-      "appearances": "9",
-      "checks": "4.1 / 6",
-      "evidence": "9EMA 1h",
-      "best_rank": "1"
+      "appearances": "5",
+      "checks": "4.8 / 6",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
+      "best_rank": "11"
     },
     {
       "rank": "12",
-      "symbol": "GOOGL",
-      "name": "ALPHABET INC CLASS A",
-      "sector": "Technology",
-      "appearances": "7",
-      "checks": "3.3 / 4",
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "sector": "Semiconductors",
+      "appearances": "5",
+      "checks": "4.6 / 6",
       "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "13"
+      "best_rank": "1"
     },
     {
       "rank": "13",
       "symbol": "GS",
       "name": "Goldman Sachs",
       "sector": "Traditional Finance",
-      "appearances": "8",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "12"
+      "appearances": "5",
+      "checks": "3.6 / 4",
+      "evidence": "9EMA 1h \u00b7 Vol 30m",
+      "best_rank": "21"
     },
     {
       "rank": "14",
-      "symbol": "CVX",
-      "name": "Chevron",
-      "sector": "Oil & Gas / Energy",
-      "appearances": "7",
-      "checks": "3.1 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "10"
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "sector": "EV, Battery & Autonomy",
+      "appearances": "5",
+      "checks": "5.0 / 5",
+      "evidence": "9EMA 1h",
+      "best_rank": "7"
     },
     {
       "rank": "15",
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "sector": "Semiconductors",
-      "appearances": "7",
-      "checks": "3.7 / 6",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
-      "best_rank": "1"
+      "symbol": "MRSH",
+      "name": "MARSH INC",
+      "sector": "Finance",
+      "appearances": "5",
+      "checks": "3.0 / 3",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
+      "best_rank": "46"
     },
     {
       "rank": "16",
       "symbol": "TXN",
       "name": "Texas Instruments",
       "sector": "Semiconductors",
-      "appearances": "6",
-      "checks": "3.8 / 5",
-      "evidence": "9EMA 1h \u00b7 Vol 30m",
-      "best_rank": "2"
-    },
-    {
-      "rank": "17",
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
-      "sector": "Traditional Finance",
       "appearances": "5",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "8"
-    },
-    {
-      "rank": "18",
-      "symbol": "INTC",
-      "name": "Intel",
-      "sector": "Quantum Computing",
-      "appearances": "5",
-      "checks": "3.4 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "8"
-    },
-    {
-      "rank": "19",
-      "symbol": "XOM",
-      "name": "ExxonMobil",
-      "sector": "Oil & Gas / Energy",
-      "appearances": "5",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "14"
-    },
-    {
-      "rank": "20",
-      "symbol": "BAC",
-      "name": "Bank of America",
-      "sector": "Traditional Finance",
-      "appearances": "4",
-      "checks": "3.8 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "13"
-    },
-    {
-      "rank": "21",
-      "symbol": "FDX",
-      "name": "FedEx",
-      "sector": "Mobility & Logistics",
-      "appearances": "4",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "23"
-    },
-    {
-      "rank": "22",
-      "symbol": "PSX",
-      "name": "Phillips 66",
-      "sector": "Oil & Gas / Energy",
-      "appearances": "4",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h",
-      "best_rank": "22"
-    },
-    {
-      "rank": "23",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "sector": "AI & Machine Learning",
-      "appearances": "5",
-      "checks": "3.6 / 4",
+      "checks": "4.0 / 4",
       "evidence": "9EMA 1h",
       "best_rank": "3"
     },
     {
-      "rank": "24",
-      "symbol": "EOG",
-      "name": "EOG Resources",
-      "sector": "Oil & Gas / Energy",
-      "appearances": "4",
-      "checks": "3.2 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "20"
-    },
-    {
-      "rank": "25",
-      "symbol": "NEE",
-      "name": "NextEra Energy",
-      "sector": "Clean Energy & Solar",
-      "appearances": "4",
-      "checks": "3.0 / 3",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "32"
-    },
-    {
-      "rank": "26",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "sector": "Semiconductors",
-      "appearances": "4",
+      "rank": "17",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "sector": "Nuclear & Uranium",
+      "appearances": "5",
       "checks": "3.8 / 5",
       "evidence": "9EMA 1h",
-      "best_rank": "4"
+      "best_rank": "40"
     },
     {
-      "rank": "27",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "sector": "EV, Battery & Autonomy",
-      "appearances": "3",
-      "checks": "3.7 / 4",
-      "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
+      "rank": "18",
+      "symbol": "GILD",
+      "name": "Gilead Sciences",
+      "sector": "Pharma & MedTech",
+      "appearances": "5",
+      "checks": "3.8 / 5",
+      "evidence": "9EMA 1h",
+      "best_rank": "16"
+    },
+    {
+      "rank": "19",
+      "symbol": "UNH",
+      "name": "UNITEDHEALTH GROUP INC",
+      "sector": "Health Care",
+      "appearances": "4",
+      "checks": "4.2 / 5",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "6"
+    },
+    {
+      "rank": "20",
+      "symbol": "XOM",
+      "name": "ExxonMobil",
+      "sector": "Oil & Gas / Energy",
+      "appearances": "5",
+      "checks": "3.4 / 4",
+      "evidence": "9EMA 1h",
       "best_rank": "33"
     },
     {
-      "rank": "28",
-      "symbol": "CAT",
-      "name": "Caterpillar",
-      "sector": "Industrials & Materials",
-      "appearances": "3",
-      "checks": "3.0 / 3",
+      "rank": "21",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Semiconductors",
+      "appearances": "5",
+      "checks": "4.8 / 6",
       "evidence": "9EMA 1h \u00b7 EMA cmp 30m",
-      "best_rank": "43"
+      "best_rank": "2"
+    },
+    {
+      "rank": "22",
+      "symbol": "OXY",
+      "name": "Occidental Petroleum",
+      "sector": "Oil & Gas / Energy",
+      "appearances": "4",
+      "checks": "3.5 / 4",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "47"
+    },
+    {
+      "rank": "23",
+      "symbol": "ELV",
+      "name": "ELEVANCE HEALTH INC",
+      "sector": "Health Care",
+      "appearances": "4",
+      "checks": "4.8 / 7",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "67"
+    },
+    {
+      "rank": "24",
+      "symbol": "CLF",
+      "name": "Cleveland-Cliffs",
+      "sector": "Industrials & Materials",
+      "appearances": "4",
+      "checks": "3.8 / 6",
+      "evidence": "9EMA 1h \u00b7 Vol 30m",
+      "best_rank": "107"
+    },
+    {
+      "rank": "25",
+      "symbol": "GOOG",
+      "name": "Alphabet",
+      "sector": "AI & Machine Learning",
+      "appearances": "4",
+      "checks": "4.5 / 5",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "2"
+    },
+    {
+      "rank": "26",
+      "symbol": "NOC",
+      "name": "Northrop Grumman",
+      "sector": "Defense & Aerospace",
+      "appearances": "4",
+      "checks": "4.5 / 6",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "59"
+    },
+    {
+      "rank": "27",
+      "symbol": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Healthcare Tools & Diagnostics",
+      "appearances": "4",
+      "checks": "4.5 / 8",
+      "evidence": "9EMA 1h \u00b7 Vol 30m \u00b7 EMA cmp 30m",
+      "best_rank": "34"
+    },
+    {
+      "rank": "28",
+      "symbol": "TTE",
+      "name": "TotalEnergies ADR",
+      "sector": "Oil & Gas / Energy",
+      "appearances": "4",
+      "checks": "4.5 / 5",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "35"
     },
     {
       "rank": "29",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "sector": "Power & Data Centers",
-      "appearances": "3",
-      "checks": "3.0 / 3",
-      "evidence": "9EMA 1h",
-      "best_rank": "26"
+      "symbol": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Mobility & Logistics",
+      "appearances": "4",
+      "checks": "3.5 / 5",
+      "evidence": "9EMA 1h \u00b7 Vol 30m",
+      "best_rank": "38"
     },
     {
       "rank": "30",
-      "symbol": "NFLX",
-      "name": "Netflix",
+      "symbol": "DIS",
+      "name": "Walt Disney",
       "sector": "Media, Telecom & Entertainment",
-      "appearances": "3",
-      "checks": "3.0 / 3",
-      "evidence": "9EMA 1h",
-      "best_rank": "12"
+      "appearances": "4",
+      "checks": "4.2 / 7",
+      "evidence": "9EMA 1h \u00b7 EMA cmp 30m \u00b7 Vol 30m",
+      "best_rank": "81"
     }
   ]
 }

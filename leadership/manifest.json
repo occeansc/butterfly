@@ -4,21 +4,21 @@
       "period": "weekly",
       "available": true,
       "leadership_names": "30",
-      "leadership_note": "of 118 eligible non-REIT tickers",
-      "observed_scans": "12",
-      "coverage": "2026-12-21 to 2026-12-24 (4 observation dates).",
-      "eligible_observations": "355",
+      "leadership_note": "of 420 eligible non-REIT tickers",
+      "observed_scans": "5",
+      "coverage": "2026-12-28 to 2026-12-31 (4 observation dates).",
+      "eligible_observations": "972",
       "top_leader": "MRK"
     },
     {
       "period": "monthly",
       "available": true,
       "leadership_names": "120",
-      "leadership_note": "of 556 eligible non-REIT tickers",
-      "observed_scans": "60",
-      "coverage": "2026-11-02 to 2026-11-30 (20 observation dates).",
-      "eligible_observations": "6,382",
-      "top_leader": "VRNS"
+      "leadership_note": "of 579 eligible non-REIT tickers",
+      "observed_scans": "59",
+      "coverage": "2026-12-01 to 2026-12-31 (22 observation dates).",
+      "eligible_observations": "6,290",
+      "top_leader": "ABBV"
     }
   ],
   "lane": "Leadership",
