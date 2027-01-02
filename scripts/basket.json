@@ -1,6 +1,6 @@
 {
  "count": 50,
- "generated_at_utc": "2027-01-01 16:23 UTC",
+ "generated_at_utc": "2027-01-02 02:27 UTC",
  "method": "Top 50 US common-stock-like Nasdaq screener rows by latest reported dollar volume, market cap >= $5B, with monthly hysteresis: retain incumbents through rank 65; prefer new entrants ranked <= 45; fill remaining slots by rank.",
  "rows": [
   {
